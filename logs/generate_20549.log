@@ -1,0 +1,17 @@
+============================================
+  JOB ID     : 20549
+  NOEUD      : heracles
+  GPU        : 0
+  DEBUT      : Mon Mar 23 12:13:57 CET 2026
+============================================
+--- Generation 100k GRU ---
+
+Chargement du modele : results_full_version1/gru_full.pth
+Device : cuda
+--- Generation 1M GRU ---
+
+Chargement du modele : results_full_version1/gru_full.pth
+Device : cuda
+============================================
+  FIN : Mon Mar 23 12:14:43 CET 2026
+============================================

@@ -1,0 +1,115 @@
+============================================
+  JOB ID     : 20797
+  NOEUD      : achille
+  GPU        : 0
+  DEBUT      : Sat Apr  4 06:41:17 CEST 2026
+============================================
+Sat Apr  4 06:41:19 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:3B:00.0 Off |                    0 |
+| N/A   30C    P0               28W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+📥 Chargement et nettoyage...
+✅ 374865 mots de passe nettoyés.
+
+========================================
+
+🚀 Début entraînement: GRU
+Epoch 01 | Val Loss: 2.6427 Acc: 0.2267 Top-3: 0.4633 PPL: 14.05 Guesswork: 25.29 bits
+Epoch 02 | Val Loss: 2.6000 Acc: 0.2395 Top-3: 0.4741 PPL: 13.46 Guesswork: 24.88 bits
+Epoch 03 | Val Loss: 2.5813 Acc: 0.2443 Top-3: 0.4809 PPL: 13.21 Guesswork: 24.70 bits
+Epoch 04 | Val Loss: 2.5700 Acc: 0.2483 Top-3: 0.4826 PPL: 13.07 Guesswork: 24.59 bits
+Epoch 05 | Val Loss: 2.5613 Acc: 0.2507 Top-3: 0.4862 PPL: 12.95 Guesswork: 24.51 bits
+Epoch 06 | Val Loss: 2.5543 Acc: 0.2521 Top-3: 0.4878 PPL: 12.86 Guesswork: 24.44 bits
+Epoch 07 | Val Loss: 2.5488 Acc: 0.2541 Top-3: 0.4889 PPL: 12.79 Guesswork: 24.39 bits
+Epoch 08 | Val Loss: 2.5452 Acc: 0.2551 Top-3: 0.4898 PPL: 12.75 Guesswork: 24.35 bits
+Epoch 09 | Val Loss: 2.5428 Acc: 0.2544 Top-3: 0.4912 PPL: 12.72 Guesswork: 24.33 bits
+Epoch 10 | Val Loss: 2.5391 Acc: 0.2568 Top-3: 0.4923 PPL: 12.67 Guesswork: 24.30 bits
+Epoch 11 | Val Loss: 2.5359 Acc: 0.2576 Top-3: 0.4935 PPL: 12.63 Guesswork: 24.27 bits
+Epoch 12 | Val Loss: 2.5355 Acc: 0.2579 Top-3: 0.4927 PPL: 12.62 Guesswork: 24.26 bits
+Epoch 13 | Val Loss: 2.5328 Acc: 0.2585 Top-3: 0.4938 PPL: 12.59 Guesswork: 24.24 bits
+Epoch 14 | Val Loss: 2.5292 Acc: 0.2599 Top-3: 0.4955 PPL: 12.54 Guesswork: 24.20 bits
+Epoch 15 | Val Loss: 2.5283 Acc: 0.2597 Top-3: 0.4947 PPL: 12.53 Guesswork: 24.19 bits
+Epoch 16 | Val Loss: 2.5280 Acc: 0.2585 Top-3: 0.4937 PPL: 12.53 Guesswork: 24.19 bits
+Epoch 17 | Val Loss: 2.5268 Acc: 0.2598 Top-3: 0.4947 PPL: 12.51 Guesswork: 24.18 bits
+Epoch 18 | Val Loss: 2.5244 Acc: 0.2608 Top-3: 0.4951 PPL: 12.48 Guesswork: 24.16 bits
+Epoch 19 | Val Loss: 2.5231 Acc: 0.2614 Top-3: 0.4963 PPL: 12.47 Guesswork: 24.14 bits
+Epoch 20 | Val Loss: 2.5223 Acc: 0.2616 Top-3: 0.4952 PPL: 12.46 Guesswork: 24.14 bits
+Epoch 21 | Val Loss: 2.5220 Acc: 0.2623 Top-3: 0.4963 PPL: 12.45 Guesswork: 24.13 bits
+Epoch 22 | Val Loss: 2.5218 Acc: 0.2619 Top-3: 0.4968 PPL: 12.45 Guesswork: 24.13 bits
+Epoch 23 | Val Loss: 2.5206 Acc: 0.2618 Top-3: 0.4965 PPL: 12.44 Guesswork: 24.12 bits
+Epoch 24 | Val Loss: 2.5190 Acc: 0.2630 Top-3: 0.4980 PPL: 12.42 Guesswork: 24.10 bits
+Epoch 25 | Val Loss: 2.5196 Acc: 0.2623 Top-3: 0.4963 PPL: 12.42 Guesswork: 24.11 bits
+Epoch 26 | Val Loss: 2.5192 Acc: 0.2626 Top-3: 0.4970 PPL: 12.42 Guesswork: 24.11 bits
+Epoch 27 | Val Loss: 2.5182 Acc: 0.2628 Top-3: 0.4979 PPL: 12.41 Guesswork: 24.10 bits
+Epoch 28 | Val Loss: 2.5165 Acc: 0.2627 Top-3: 0.4975 PPL: 12.39 Guesswork: 24.08 bits
+Epoch 29 | Val Loss: 2.5156 Acc: 0.2633 Top-3: 0.4986 PPL: 12.37 Guesswork: 24.07 bits
+Epoch 30 | Val Loss: 2.5153 Acc: 0.2638 Top-3: 0.4988 PPL: 12.37 Guesswork: 24.07 bits
+
+========================================
+
+🚀 Début entraînement: LSTM
+Epoch 01 | Val Loss: 2.6820 Acc: 0.2153 Top-3: 0.4512 PPL: 14.61 Guesswork: 25.66 bits
+Epoch 02 | Val Loss: 2.6340 Acc: 0.2288 Top-3: 0.4630 PPL: 13.93 Guesswork: 25.20 bits
+Epoch 03 | Val Loss: 2.6083 Acc: 0.2335 Top-3: 0.4714 PPL: 13.58 Guesswork: 24.96 bits
+Epoch 04 | Val Loss: 2.5933 Acc: 0.2388 Top-3: 0.4753 PPL: 13.37 Guesswork: 24.82 bits
+Epoch 05 | Val Loss: 2.5828 Acc: 0.2427 Top-3: 0.4812 PPL: 13.23 Guesswork: 24.72 bits
+Epoch 06 | Val Loss: 2.5747 Acc: 0.2463 Top-3: 0.4821 PPL: 13.13 Guesswork: 24.64 bits
+Epoch 07 | Val Loss: 2.5671 Acc: 0.2466 Top-3: 0.4834 PPL: 13.03 Guesswork: 24.57 bits
+Epoch 08 | Val Loss: 2.5631 Acc: 0.2473 Top-3: 0.4858 PPL: 12.98 Guesswork: 24.53 bits
+Epoch 09 | Val Loss: 2.5562 Acc: 0.2509 Top-3: 0.4862 PPL: 12.89 Guesswork: 24.46 bits
+Epoch 10 | Val Loss: 2.5549 Acc: 0.2517 Top-3: 0.4881 PPL: 12.87 Guesswork: 24.45 bits
+Epoch 11 | Val Loss: 2.5519 Acc: 0.2517 Top-3: 0.4883 PPL: 12.83 Guesswork: 24.42 bits
+Epoch 12 | Val Loss: 2.5487 Acc: 0.2533 Top-3: 0.4898 PPL: 12.79 Guesswork: 24.39 bits
+Epoch 13 | Val Loss: 2.5458 Acc: 0.2538 Top-3: 0.4896 PPL: 12.75 Guesswork: 24.36 bits
+Epoch 14 | Val Loss: 2.5469 Acc: 0.2531 Top-3: 0.4896 PPL: 12.77 Guesswork: 24.37 bits
+Epoch 15 | Val Loss: 2.5431 Acc: 0.2540 Top-3: 0.4911 PPL: 12.72 Guesswork: 24.34 bits
+Epoch 16 | Val Loss: 2.5415 Acc: 0.2549 Top-3: 0.4915 PPL: 12.70 Guesswork: 24.32 bits
+Epoch 17 | Val Loss: 2.5413 Acc: 0.2549 Top-3: 0.4918 PPL: 12.70 Guesswork: 24.32 bits
+Epoch 18 | Val Loss: 2.5380 Acc: 0.2562 Top-3: 0.4925 PPL: 12.65 Guesswork: 24.29 bits
+Epoch 19 | Val Loss: 2.5393 Acc: 0.2562 Top-3: 0.4917 PPL: 12.67 Guesswork: 24.30 bits
+Epoch 20 | Val Loss: 2.5366 Acc: 0.2570 Top-3: 0.4917 PPL: 12.64 Guesswork: 24.27 bits
+Epoch 21 | Val Loss: 2.5360 Acc: 0.2568 Top-3: 0.4919 PPL: 12.63 Guesswork: 24.27 bits
+Epoch 22 | Val Loss: 2.5355 Acc: 0.2565 Top-3: 0.4944 PPL: 12.62 Guesswork: 24.26 bits
+Epoch 23 | Val Loss: 2.5327 Acc: 0.2584 Top-3: 0.4932 PPL: 12.59 Guesswork: 24.24 bits
+Epoch 24 | Val Loss: 2.5329 Acc: 0.2570 Top-3: 0.4926 PPL: 12.59 Guesswork: 24.24 bits
+Epoch 25 | Val Loss: 2.5316 Acc: 0.2571 Top-3: 0.4939 PPL: 12.57 Guesswork: 24.22 bits
+Epoch 26 | Val Loss: 2.5301 Acc: 0.2583 Top-3: 0.4935 PPL: 12.56 Guesswork: 24.21 bits
+Epoch 27 | Val Loss: 2.5289 Acc: 0.2588 Top-3: 0.4941 PPL: 12.54 Guesswork: 24.20 bits
+Epoch 28 | Val Loss: 2.5322 Acc: 0.2571 Top-3: 0.4934 PPL: 12.58 Guesswork: 24.23 bits
+Epoch 29 | Val Loss: 2.5278 Acc: 0.2601 Top-3: 0.4948 PPL: 12.53 Guesswork: 24.19 bits
+Epoch 30 | Val Loss: 2.5274 Acc: 0.2581 Top-3: 0.4952 PPL: 12.52 Guesswork: 24.18 bits
+
+📋 Tableau LaTeX pour ton mémoire (dernière époque) :
+\begin{table}[h]
+\centering
+\caption{Métriques de performance des modèles RNN}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Modèle} & \textbf{Acc (\%)} & \textbf{Top-3 (\%)} & \textbf{Perplexité} & \textbf{Guesswork (bits)} & \textbf{Val Loss} \\
+\midrule
+GRU & 26.38 & 49.88 & 12.37 & 24.07 & 2.5153 \\
+LSTM & 25.81 & 49.52 & 12.52 & 24.18 & 2.5274 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+🎉 Terminé. Modèles, graphiques et CSV sauvegardés.
+============================================
+  FIN : Sat Apr  4 06:54:03 CEST 2026
+============================================

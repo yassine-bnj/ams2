@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "train_gru_lstm.py", line 225, in <module>
+    train_ds, val_ds = random_split(dataset, [int(0.9*len(dataset)), int(0.1*len(dataset))], 
+  File "/home/nas-wks01/users/uapv2600751/miniconda3/envs/password_factory/lib/python3.8/site-packages/torch/utils/data/dataset.py", line 480, in random_split
+    raise ValueError(
+ValueError: Sum of input lengths does not equal the length of the input dataset!

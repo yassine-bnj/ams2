@@ -1,0 +1,144 @@
+============================================
+  JOB ID     : 20740
+  NOEUD      : heracles
+  GPU        : 0
+  DEBUT      : Sun Mar 29 07:54:19 CEST 2026
+============================================
+Sun Mar 29 07:54:21 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:3B:00.0 Off |                    0 |
+| N/A   33C    P0               28W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+🔬 LSTM/GRU + Dense Layers - Architecture Hybride
+======================================================================
+📊 375853 mots de passe chargés
+
+======================================================================
+🚀 Modèle LSTM + Dense Layers
+======================================================================
+🚀 Device: cuda
+✓ 49466 mots de passe après filtrage
+✓ Vocabulaire: 91 caractères
+
+📐 Architecture du modèle:
+   Embedding: 256
+   LSTM: 512 (×2)
+   Dense 1: 512 ← C'est ça que ton ami utilise!
+   Dense 2: 256
+   Output: 91
+Epoch 1/30 - Loss: 2.3440 - Accuracy: 22.25%
+Epoch 2/30 - Loss: 2.2444 - Accuracy: 24.03%
+Epoch 3/30 - Loss: 2.2312 - Accuracy: 24.42%
+Epoch 4/30 - Loss: 2.2235 - Accuracy: 24.57%
+Epoch 5/30 - Loss: 2.2196 - Accuracy: 24.61%
+Epoch 6/30 - Loss: 2.2157 - Accuracy: 24.78%
+Epoch 7/30 - Loss: 2.2134 - Accuracy: 24.67%
+Epoch 8/30 - Loss: 2.2119 - Accuracy: 24.78%
+Epoch 9/30 - Loss: 2.2098 - Accuracy: 24.86%
+Epoch 10/30 - Loss: 2.2076 - Accuracy: 24.92%
+Epoch 11/30 - Loss: 2.2074 - Accuracy: 24.97%
+Epoch 12/30 - Loss: 2.2062 - Accuracy: 24.91%
+Epoch 13/30 - Loss: 2.2046 - Accuracy: 24.97%
+Epoch 14/30 - Loss: 2.2036 - Accuracy: 24.94%
+Epoch 15/30 - Loss: 2.2028 - Accuracy: 24.99%
+Epoch 16/30 - Loss: 2.1924 - Accuracy: 25.24%
+Epoch 17/30 - Loss: 2.1879 - Accuracy: 25.33%
+Epoch 18/30 - Loss: 2.1859 - Accuracy: 25.36%
+Epoch 19/30 - Loss: 2.1838 - Accuracy: 25.43%
+Epoch 20/30 - Loss: 2.1815 - Accuracy: 25.50%
+Epoch 21/30 - Loss: 2.1798 - Accuracy: 25.51%
+Epoch 22/30 - Loss: 2.1780 - Accuracy: 25.55%
+Epoch 23/30 - Loss: 2.1764 - Accuracy: 25.56%
+Epoch 24/30 - Loss: 2.1756 - Accuracy: 25.64%
+Epoch 25/30 - Loss: 2.1738 - Accuracy: 25.64%
+Epoch 26/30 - Loss: 2.1722 - Accuracy: 25.70%
+Epoch 27/30 - Loss: 2.1703 - Accuracy: 25.77%
+Epoch 28/30 - Loss: 2.1685 - Accuracy: 25.92%
+Epoch 29/30 - Loss: 2.1672 - Accuracy: 25.99%
+Epoch 30/30 - Loss: 2.1662 - Accuracy: 25.92%
+
+  ✓ Loss: 2.1662
+  ✓ Accuracy: 25.92%
+  ✓ Temps: 136.75s
+  ✓ % Mixte: 10.00%
+  ✓ Exemples: ['278911', '72745', '500363']
+
+======================================================================
+🚀 Modèle GRU + Dense Layers
+======================================================================
+🚀 Device: cuda
+✓ 49466 mots de passe après filtrage
+✓ Vocabulaire: 91 caractères
+
+📐 Architecture du modèle:
+   Embedding: 256
+   GRU: 512 (×2)
+   Dense 1: 512 ← C'est ça que ton ami utilise!
+   Dense 2: 256
+   Output: 91
+Epoch 1/30 - Loss: 2.4073 - Accuracy: 21.40%
+Epoch 2/30 - Loss: 2.3006 - Accuracy: 22.59%
+Epoch 3/30 - Loss: 2.2942 - Accuracy: 22.66%
+Epoch 4/30 - Loss: 2.2968 - Accuracy: 22.84%
+Epoch 5/30 - Loss: 2.2875 - Accuracy: 23.05%
+Epoch 6/30 - Loss: 2.2843 - Accuracy: 23.08%
+Epoch 7/30 - Loss: 2.2804 - Accuracy: 23.21%
+Epoch 8/30 - Loss: 2.2773 - Accuracy: 23.25%
+Epoch 9/30 - Loss: 2.2796 - Accuracy: 23.21%
+Epoch 10/30 - Loss: 2.2783 - Accuracy: 23.26%
+Epoch 11/30 - Loss: 2.2815 - Accuracy: 23.22%
+Epoch 12/30 - Loss: 2.2803 - Accuracy: 23.26%
+Epoch 13/30 - Loss: 2.2765 - Accuracy: 23.27%
+Epoch 14/30 - Loss: 2.2767 - Accuracy: 23.27%
+Epoch 15/30 - Loss: 2.2790 - Accuracy: 23.24%
+Epoch 16/30 - Loss: 2.2668 - Accuracy: 23.49%
+Epoch 17/30 - Loss: 2.2626 - Accuracy: 23.65%
+Epoch 18/30 - Loss: 2.2618 - Accuracy: 23.66%
+Epoch 19/30 - Loss: 2.2603 - Accuracy: 23.64%
+Epoch 20/30 - Loss: 2.2579 - Accuracy: 23.69%
+Epoch 21/30 - Loss: 2.2570 - Accuracy: 23.62%
+Epoch 22/30 - Loss: 2.2559 - Accuracy: 23.69%
+Epoch 23/30 - Loss: 2.2550 - Accuracy: 23.72%
+Epoch 24/30 - Loss: 2.2543 - Accuracy: 23.68%
+Epoch 25/30 - Loss: 2.2537 - Accuracy: 23.75%
+Epoch 26/30 - Loss: 2.2535 - Accuracy: 23.75%
+Epoch 27/30 - Loss: 2.2522 - Accuracy: 23.76%
+Epoch 28/30 - Loss: 2.2520 - Accuracy: 23.84%
+Epoch 29/30 - Loss: 2.2514 - Accuracy: 23.86%
+Epoch 30/30 - Loss: 2.2512 - Accuracy: 23.80%
+
+  ✓ Loss: 2.2512
+  ✓ Accuracy: 23.80%
+  ✓ Temps: 114.73s
+  ✓ % Mixte: 20.00%
+  ✓ Exemples: ['6768131', '2681298501', '3524773']
+
+======================================================================
+📊 TABLEAU FINAL
+======================================================================
+Modèle     Loss         Accuracy     Temps      Mixte     
+----------------------------------------------------------------------
+LSTM       2.1662       25.92      % 136.75    s 10.00     %
+GRU        2.2512       23.80      % 114.73    s 20.00     %
+
+🏆 MEILLEUR: LSTM - Accuracy: 25.92%
+
+✓ Résultats sauvegardés: generated_passwords/model_comparison_dense.json
+============================================
+  FIN : Sun Mar 29 07:58:46 CEST 2026
+============================================

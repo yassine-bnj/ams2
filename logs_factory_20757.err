@@ -1,0 +1,16 @@
+/var/spool/slurmd/job20757/slurm_script: line 13: module: command not found
+ERROR: The install method you used for conda--probably either `pip install conda`
+or `easy_install conda`--is not compatible with using conda as an application.
+If your intention is to install conda as a standalone application, currently
+supported install methods include the Anaconda installer and the miniconda
+installer.  You can download the miniconda installer from
+https://conda.io/miniconda.html.
+
+2026-03-29 22:17:24.763798: I tensorflow/tsl/cuda/cudart_stub.cc:28] Could not find cuda drivers on your machine, GPU will not be used.
+2026-03-29 22:17:24.820995: I tensorflow/tsl/cuda/cudart_stub.cc:28] Could not find cuda drivers on your machine, GPU will not be used.
+2026-03-29 22:17:24.821588: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-03-29 22:17:27.570323: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+2026-03-29 22:17:37.208113: W tensorflow/core/common_runtime/gpu/gpu_device.cc:1960] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+slurmstepd: error: *** JOB 20757 ON heracles CANCELLED AT 2026-03-29T22:23:57 ***

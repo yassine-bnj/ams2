@@ -1,0 +1,58 @@
+============================================
+  JOB ID     : 20764
+  NOEUD      : heracles
+  GPU        : 0
+  DEBUT      : Mon Mar 30 00:08:33 CEST 2026
+============================================
+Mon Mar 30 00:08:34 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:AF:00.0 Off |                    0 |
+| N/A   37C    P0               27W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+--- DEVICE: cuda ---
+Lecture de train.txt...
+Terminé en 0.09s | 375,853 lignes chargées.
+Vocabulaire : 95 caractères uniques.
+
+--- Démarrage de l'entraînement ---
+Epoch 1 | Batch 100/368 | Loss: 2.8280
+Epoch 1 | Batch 200/368 | Loss: 2.7332
+Epoch 1 | Batch 300/368 | Loss: 2.6942
+✅ Epoch 1 terminée en 10.18s
+Epoch 2 | Batch 100/368 | Loss: 2.6636
+Epoch 2 | Batch 200/368 | Loss: 2.6037
+Epoch 2 | Batch 300/368 | Loss: 2.5987
+✅ Epoch 2 terminée en 9.38s
+Epoch 3 | Batch 100/368 | Loss: 2.5775
+Epoch 3 | Batch 200/368 | Loss: 2.5666
+Epoch 3 | Batch 300/368 | Loss: 2.5388
+✅ Epoch 3 terminée en 9.36s
+Epoch 4 | Batch 100/368 | Loss: 2.5127
+Epoch 4 | Batch 200/368 | Loss: 2.5360
+Epoch 4 | Batch 300/368 | Loss: 2.5319
+✅ Epoch 4 terminée en 9.37s
+Epoch 5 | Batch 100/368 | Loss: 2.5148
+Epoch 5 | Batch 200/368 | Loss: 2.4726
+Epoch 5 | Batch 300/368 | Loss: 2.5238
+✅ Epoch 5 terminée en 9.27s
+
+--- Génération du fichier 10k.txt ---
+Terminé !
+============================================
+  FIN : Mon Mar 30 00:10:21 CEST 2026
+============================================

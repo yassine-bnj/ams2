@@ -1,0 +1,70 @@
+============================================
+  JOB ID     : 20738
+  NOEUD      : heracles
+  GPU        : 0
+  DEBUT      : Sun Mar 29 06:36:35 CEST 2026
+============================================
+Sun Mar 29 06:36:37 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:AF:00.0 Off |                    0 |
+| N/A   37C    P0               27W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+🔬 Transformer pour Génération de Mots de Passe
+============================================================
+📊 375853 mots de passe chargés
+🚀 Device: cuda
+✓ Vocabulaire: 95 caractères
+
+🎓 Entraînement...
+Epoch 1/30 - Loss: 2.7259 - Accuracy: 23.46%
+Epoch 2/30 - Loss: 2.6305 - Accuracy: 25.90%
+Epoch 3/30 - Loss: 2.5950 - Accuracy: 26.85%
+Epoch 4/30 - Loss: 2.5739 - Accuracy: 27.38%
+Epoch 5/30 - Loss: 2.5583 - Accuracy: 27.83%
+Epoch 6/30 - Loss: 2.5472 - Accuracy: 28.09%
+Epoch 7/30 - Loss: 2.5384 - Accuracy: 28.32%
+Epoch 8/30 - Loss: 2.5312 - Accuracy: 28.52%
+Epoch 9/30 - Loss: 2.5257 - Accuracy: 28.69%
+Epoch 10/30 - Loss: 2.5205 - Accuracy: 28.82%
+Epoch 11/30 - Loss: 2.5161 - Accuracy: 28.91%
+Epoch 12/30 - Loss: 2.5124 - Accuracy: 29.01%
+Epoch 13/30 - Loss: 2.5089 - Accuracy: 29.11%
+Epoch 14/30 - Loss: 2.5061 - Accuracy: 29.16%
+Epoch 15/30 - Loss: 2.5032 - Accuracy: 29.27%
+Epoch 16/30 - Loss: 2.4776 - Accuracy: 29.90%
+Epoch 17/30 - Loss: 2.4704 - Accuracy: 30.07%
+Epoch 18/30 - Loss: 2.4669 - Accuracy: 30.15%
+Epoch 19/30 - Loss: 2.4642 - Accuracy: 30.23%
+Epoch 20/30 - Loss: 2.4620 - Accuracy: 30.25%
+Epoch 21/30 - Loss: 2.4598 - Accuracy: 30.32%
+Epoch 22/30 - Loss: 2.4586 - Accuracy: 30.35%
+Epoch 23/30 - Loss: 2.4565 - Accuracy: 30.41%
+Epoch 24/30 - Loss: 2.4551 - Accuracy: 30.42%
+Epoch 25/30 - Loss: 2.4537 - Accuracy: 30.47%
+Epoch 26/30 - Loss: 2.4526 - Accuracy: 30.50%
+Epoch 27/30 - Loss: 2.4510 - Accuracy: 30.55%
+Epoch 28/30 - Loss: 2.4499 - Accuracy: 30.54%
+Epoch 29/30 - Loss: 2.4492 - Accuracy: 30.59%
+Epoch 30/30 - Loss: 2.4480 - Accuracy: 30.59%
+
+✓ Accuracy Finale: 30.59%
+
+📝 Exemples: ['plumbeger', 'lessbasn1', 'tlovite', 'bftoeyudi21', 'boss2003']
+============================================
+  FIN : Sun Mar 29 07:12:10 CEST 2026
+============================================

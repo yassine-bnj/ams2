@@ -1,0 +1,744 @@
+============================================
+  JOB ID     : 20698
+  NOEUD      : achille
+  GPU        : 0
+  DEBUT      : Sat Mar 28 14:52:46 CET 2026
+============================================
+Sat Mar 28 14:52:47 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:AF:00.0 Off |                    0 |
+| N/A   37C    P0               27W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+============================================================
+  ENTRAINEMENT LSTM & GRU - CORPUS COMPLET
+============================================================
+  Fichier       : train.txt
+  Epochs max    : 100  (early stopping patience=15)
+  Hidden dim    : 256
+  Output        : results_full_version1/
+============================================================
+
+Chargement du corpus...
+  375,853 mots de passe charges
+  Exemples : ['-1269', '0', '0.12345']  ...  ['zzzzzzzzx', 'zzzzzzzzz', 'zzzzzzzzzz']
+
+Device : cuda
+  Vocabulaire : 95 caracteres
+
+Split : 338,267 train  |  37,586 validation
+
+============================================================
+  ENTRAINEMENT LSTM
+============================================================
+  Parametres : 1,484,511
+  Epoch   1/100  Batch  200/1322  Train Loss: 3.1966
+  Epoch   1/100  Batch  400/1322  Train Loss: 3.0494
+  Epoch   1/100  Batch  600/1322  Train Loss: 2.9782
+  Epoch   1/100  Batch  800/1322  Train Loss: 2.9301
+  Epoch   1/100  Batch 1000/1322  Train Loss: 2.8941
+  Epoch   1/100  Batch 1200/1322  Train Loss: 2.8661
+  Epoch   1/100  Train: 2.8513  Val: 2.6693  Acc: 24.8%  Gap: -0.1821  Duree: 25s  Reste: 41.9min
+     --> Meilleur modele sauvegarde (val=2.6693)
+  Epoch   2/100  Batch  200/1322  Train Loss: 2.6812
+  Epoch   2/100  Batch  400/1322  Train Loss: 2.6749
+  Epoch   2/100  Batch  600/1322  Train Loss: 2.6688
+  Epoch   2/100  Batch  800/1322  Train Loss: 2.6624
+  Epoch   2/100  Batch 1000/1322  Train Loss: 2.6567
+  Epoch   2/100  Batch 1200/1322  Train Loss: 2.6513
+  Epoch   2/100  Train: 2.6479  Val: 2.5743  Acc: 27.3%  Gap: -0.0736  Duree: 24s  Reste: 40.7min
+     --> Meilleur modele sauvegarde (val=2.5743)
+  Epoch   3/100  Batch  200/1322  Train Loss: 2.5987
+  Epoch   3/100  Batch  400/1322  Train Loss: 2.5985
+  Epoch   3/100  Batch  600/1322  Train Loss: 2.5954
+  Epoch   3/100  Batch  800/1322  Train Loss: 2.5925
+  Epoch   3/100  Batch 1000/1322  Train Loss: 2.5897
+  Epoch   3/100  Batch 1200/1322  Train Loss: 2.5870
+  Epoch   3/100  Train: 2.5851  Val: 2.5303  Acc: 28.6%  Gap: -0.0548  Duree: 24s  Reste: 40.1min
+     --> Meilleur modele sauvegarde (val=2.5303)
+  Epoch   4/100  Batch  200/1322  Train Loss: 2.5572
+  Epoch   4/100  Batch  400/1322  Train Loss: 2.5562
+  Epoch   4/100  Batch  600/1322  Train Loss: 2.5546
+  Epoch   4/100  Batch  800/1322  Train Loss: 2.5542
+  Epoch   4/100  Batch 1000/1322  Train Loss: 2.5521
+  Epoch   4/100  Batch 1200/1322  Train Loss: 2.5504
+  Epoch   4/100  Train: 2.5494  Val: 2.5062  Acc: 29.2%  Gap: -0.0432  Duree: 24s  Reste: 39.6min
+     --> Meilleur modele sauvegarde (val=2.5062)
+  Epoch   5/100  Batch  200/1322  Train Loss: 2.5282
+  Epoch   5/100  Batch  400/1322  Train Loss: 2.5282
+  Epoch   5/100  Batch  600/1322  Train Loss: 2.5271
+  Epoch   5/100  Batch  800/1322  Train Loss: 2.5270
+  Epoch   5/100  Batch 1000/1322  Train Loss: 2.5264
+  Epoch   5/100  Batch 1200/1322  Train Loss: 2.5256
+  Epoch   5/100  Train: 2.5252  Val: 2.4859  Acc: 29.8%  Gap: -0.0394  Duree: 24s  Reste: 39.1min
+     --> Meilleur modele sauvegarde (val=2.4859)
+  Epoch   6/100  Batch  200/1322  Train Loss: 2.5071
+  Epoch   6/100  Batch  400/1322  Train Loss: 2.5080
+  Epoch   6/100  Batch  600/1322  Train Loss: 2.5074
+  Epoch   6/100  Batch  800/1322  Train Loss: 2.5079
+  Epoch   6/100  Batch 1000/1322  Train Loss: 2.5081
+  Epoch   6/100  Batch 1200/1322  Train Loss: 2.5082
+  Epoch   6/100  Train: 2.5079  Val: 2.4728  Acc: 30.1%  Gap: -0.0352  Duree: 24s  Reste: 38.6min
+     --> Meilleur modele sauvegarde (val=2.4728)
+  Epoch   7/100  Batch  200/1322  Train Loss: 2.4933
+  Epoch   7/100  Batch  400/1322  Train Loss: 2.4941
+  Epoch   7/100  Batch  600/1322  Train Loss: 2.4939
+  Epoch   7/100  Batch  800/1322  Train Loss: 2.4935
+  Epoch   7/100  Batch 1000/1322  Train Loss: 2.4941
+  Epoch   7/100  Batch 1200/1322  Train Loss: 2.4938
+  Epoch   7/100  Train: 2.4936  Val: 2.4630  Acc: 30.4%  Gap: -0.0306  Duree: 24s  Reste: 38.2min
+     --> Meilleur modele sauvegarde (val=2.4630)
+  Epoch   8/100  Batch  200/1322  Train Loss: 2.4831
+  Epoch   8/100  Batch  400/1322  Train Loss: 2.4822
+  Epoch   8/100  Batch  600/1322  Train Loss: 2.4826
+  Epoch   8/100  Batch  800/1322  Train Loss: 2.4831
+  Epoch   8/100  Batch 1000/1322  Train Loss: 2.4833
+  Epoch   8/100  Batch 1200/1322  Train Loss: 2.4833
+  Epoch   8/100  Train: 2.4830  Val: 2.4557  Acc: 30.5%  Gap: -0.0273  Duree: 24s  Reste: 37.8min
+     --> Meilleur modele sauvegarde (val=2.4557)
+  Epoch   9/100  Batch  200/1322  Train Loss: 2.4722
+  Epoch   9/100  Batch  400/1322  Train Loss: 2.4731
+  Epoch   9/100  Batch  600/1322  Train Loss: 2.4739
+  Epoch   9/100  Batch  800/1322  Train Loss: 2.4740
+  Epoch   9/100  Batch 1000/1322  Train Loss: 2.4738
+  Epoch   9/100  Batch 1200/1322  Train Loss: 2.4735
+  Epoch   9/100  Train: 2.4735  Val: 2.4498  Acc: 30.8%  Gap: -0.0237  Duree: 24s  Reste: 37.3min
+     --> Meilleur modele sauvegarde (val=2.4498)
+  Epoch  10/100  Batch  200/1322  Train Loss: 2.4682
+  Epoch  10/100  Batch  400/1322  Train Loss: 2.4660
+  Epoch  10/100  Batch  600/1322  Train Loss: 2.4664
+  Epoch  10/100  Batch  800/1322  Train Loss: 2.4658
+  Epoch  10/100  Batch 1000/1322  Train Loss: 2.4661
+  Epoch  10/100  Batch 1200/1322  Train Loss: 2.4664
+  Epoch  10/100  Train: 2.4662  Val: 2.4452  Acc: 30.9%  Gap: -0.0210  Duree: 24s  Reste: 36.9min
+     --> Meilleur modele sauvegarde (val=2.4452)
+  Epoch  11/100  Batch  200/1322  Train Loss: 2.4555
+  Epoch  11/100  Batch  400/1322  Train Loss: 2.4554
+  Epoch  11/100  Batch  600/1322  Train Loss: 2.4569
+  Epoch  11/100  Batch  800/1322  Train Loss: 2.4586
+  Epoch  11/100  Batch 1000/1322  Train Loss: 2.4595
+  Epoch  11/100  Batch 1200/1322  Train Loss: 2.4598
+  Epoch  11/100  Train: 2.4601  Val: 2.4412  Acc: 31.0%  Gap: -0.0189  Duree: 24s  Reste: 36.4min
+     --> Meilleur modele sauvegarde (val=2.4412)
+  Epoch  12/100  Batch  200/1322  Train Loss: 2.4492
+  Epoch  12/100  Batch  400/1322  Train Loss: 2.4515
+  Epoch  12/100  Batch  600/1322  Train Loss: 2.4524
+  Epoch  12/100  Batch  800/1322  Train Loss: 2.4519
+  Epoch  12/100  Batch 1000/1322  Train Loss: 2.4532
+  Epoch  12/100  Batch 1200/1322  Train Loss: 2.4535
+  Epoch  12/100  Train: 2.4539  Val: 2.4368  Acc: 31.2%  Gap: -0.0172  Duree: 25s  Reste: 36.0min
+     --> Meilleur modele sauvegarde (val=2.4368)
+  Epoch  13/100  Batch  200/1322  Train Loss: 2.4471
+  Epoch  13/100  Batch  400/1322  Train Loss: 2.4460
+  Epoch  13/100  Batch  600/1322  Train Loss: 2.4476
+  Epoch  13/100  Batch  800/1322  Train Loss: 2.4490
+  Epoch  13/100  Batch 1000/1322  Train Loss: 2.4484
+  Epoch  13/100  Batch 1200/1322  Train Loss: 2.4486
+  Epoch  13/100  Train: 2.4493  Val: 2.4347  Acc: 31.1%  Gap: -0.0146  Duree: 24s  Reste: 35.6min
+     --> Meilleur modele sauvegarde (val=2.4347)
+  Epoch  14/100  Batch  200/1322  Train Loss: 2.4438
+  Epoch  14/100  Batch  400/1322  Train Loss: 2.4431
+  Epoch  14/100  Batch  600/1322  Train Loss: 2.4442
+  Epoch  14/100  Batch  800/1322  Train Loss: 2.4433
+  Epoch  14/100  Batch 1000/1322  Train Loss: 2.4441
+  Epoch  14/100  Batch 1200/1322  Train Loss: 2.4444
+  Epoch  14/100  Train: 2.4448  Val: 2.4325  Acc: 31.3%  Gap: -0.0123  Duree: 24s  Reste: 35.2min
+     --> Meilleur modele sauvegarde (val=2.4325)
+  Epoch  15/100  Batch  200/1322  Train Loss: 2.4337
+  Epoch  15/100  Batch  400/1322  Train Loss: 2.4377
+  Epoch  15/100  Batch  600/1322  Train Loss: 2.4388
+  Epoch  15/100  Batch  800/1322  Train Loss: 2.4391
+  Epoch  15/100  Batch 1000/1322  Train Loss: 2.4406
+  Epoch  15/100  Batch 1200/1322  Train Loss: 2.4407
+  Epoch  15/100  Train: 2.4410  Val: 2.4314  Acc: 31.3%  Gap: -0.0096  Duree: 24s  Reste: 34.8min
+     --> Meilleur modele sauvegarde (val=2.4314)
+  Epoch  16/100  Batch  200/1322  Train Loss: 2.4306
+  Epoch  16/100  Batch  400/1322  Train Loss: 2.4340
+  Epoch  16/100  Batch  600/1322  Train Loss: 2.4349
+  Epoch  16/100  Batch  800/1322  Train Loss: 2.4352
+  Epoch  16/100  Batch 1000/1322  Train Loss: 2.4361
+  Epoch  16/100  Batch 1200/1322  Train Loss: 2.4367
+  Epoch  16/100  Train: 2.4370  Val: 2.4298  Acc: 31.4%  Gap: -0.0071  Duree: 25s  Reste: 34.4min
+     --> Meilleur modele sauvegarde (val=2.4298)
+  Epoch  17/100  Batch  200/1322  Train Loss: 2.4307
+  Epoch  17/100  Batch  400/1322  Train Loss: 2.4334
+  Epoch  17/100  Batch  600/1322  Train Loss: 2.4332
+  Epoch  17/100  Batch  800/1322  Train Loss: 2.4326
+  Epoch  17/100  Batch 1000/1322  Train Loss: 2.4330
+  Epoch  17/100  Batch 1200/1322  Train Loss: 2.4331
+  Epoch  17/100  Train: 2.4336  Val: 2.4276  Acc: 31.4%  Gap: -0.0060  Duree: 24s  Reste: 34.0min
+     --> Meilleur modele sauvegarde (val=2.4276)
+  Epoch  18/100  Batch  200/1322  Train Loss: 2.4236
+  Epoch  18/100  Batch  400/1322  Train Loss: 2.4253
+  Epoch  18/100  Batch  600/1322  Train Loss: 2.4270
+  Epoch  18/100  Batch  800/1322  Train Loss: 2.4299
+  Epoch  18/100  Batch 1000/1322  Train Loss: 2.4298
+  Epoch  18/100  Batch 1200/1322  Train Loss: 2.4306
+  Epoch  18/100  Train: 2.4310  Val: 2.4274  Acc: 31.4%  Gap: -0.0037  Duree: 25s  Reste: 33.6min
+     --> Pas d'amelioration (1/15)
+  Epoch  19/100  Batch  200/1322  Train Loss: 2.4257
+  Epoch  19/100  Batch  400/1322  Train Loss: 2.4251
+  Epoch  19/100  Batch  600/1322  Train Loss: 2.4247
+  Epoch  19/100  Batch  800/1322  Train Loss: 2.4257
+  Epoch  19/100  Batch 1000/1322  Train Loss: 2.4262
+  Epoch  19/100  Batch 1200/1322  Train Loss: 2.4271
+  Epoch  19/100  Train: 2.4278  Val: 2.4250  Acc: 31.4%  Gap: -0.0028  Duree: 25s  Reste: 33.2min
+     --> Meilleur modele sauvegarde (val=2.4250)
+  Epoch  20/100  Batch  200/1322  Train Loss: 2.4192
+  Epoch  20/100  Batch  400/1322  Train Loss: 2.4217
+  Epoch  20/100  Batch  600/1322  Train Loss: 2.4225
+  Epoch  20/100  Batch  800/1322  Train Loss: 2.4258
+  Epoch  20/100  Batch 1000/1322  Train Loss: 2.4265
+  Epoch  20/100  Batch 1200/1322  Train Loss: 2.4258
+  Epoch  20/100  Train: 2.4258  Val: 2.4235  Acc: 31.5%  Gap: -0.0022  Duree: 24s  Reste: 32.8min
+     --> Meilleur modele sauvegarde (val=2.4235)
+  Epoch  21/100  Batch  200/1322  Train Loss: 2.4187
+  Epoch  21/100  Batch  400/1322  Train Loss: 2.4189
+  Epoch  21/100  Batch  600/1322  Train Loss: 2.4200
+  Epoch  21/100  Batch  800/1322  Train Loss: 2.4214
+  Epoch  21/100  Batch 1000/1322  Train Loss: 2.4220
+  Epoch  21/100  Batch 1200/1322  Train Loss: 2.4233
+  Epoch  21/100  Train: 2.4233  Val: 2.4238  Acc: 31.5%  Gap: +0.0005  Duree: 24s  Reste: 32.4min
+     --> Pas d'amelioration (1/15)
+  Epoch  22/100  Batch  200/1322  Train Loss: 2.4176
+  Epoch  22/100  Batch  400/1322  Train Loss: 2.4164
+  Epoch  22/100  Batch  600/1322  Train Loss: 2.4177
+  Epoch  22/100  Batch  800/1322  Train Loss: 2.4190
+  Epoch  22/100  Batch 1000/1322  Train Loss: 2.4201
+  Epoch  22/100  Batch 1200/1322  Train Loss: 2.4210
+  Epoch  22/100  Train: 2.4212  Val: 2.4225  Acc: 31.6%  Gap: +0.0013  Duree: 24s  Reste: 31.9min
+     --> Meilleur modele sauvegarde (val=2.4225)
+  Epoch  23/100  Batch  200/1322  Train Loss: 2.4163
+  Epoch  23/100  Batch  400/1322  Train Loss: 2.4180
+  Epoch  23/100  Batch  600/1322  Train Loss: 2.4177
+  Epoch  23/100  Batch  800/1322  Train Loss: 2.4182
+  Epoch  23/100  Batch 1000/1322  Train Loss: 2.4187
+  Epoch  23/100  Batch 1200/1322  Train Loss: 2.4190
+  Epoch  23/100  Train: 2.4190  Val: 2.4229  Acc: 31.5%  Gap: +0.0039  Duree: 24s  Reste: 31.5min
+     --> Pas d'amelioration (1/15)
+  Epoch  24/100  Batch  200/1322  Train Loss: 2.4120
+  Epoch  24/100  Batch  400/1322  Train Loss: 2.4133
+  Epoch  24/100  Batch  600/1322  Train Loss: 2.4146
+  Epoch  24/100  Batch  800/1322  Train Loss: 2.4153
+  Epoch  24/100  Batch 1000/1322  Train Loss: 2.4160
+  Epoch  24/100  Batch 1200/1322  Train Loss: 2.4165
+  Epoch  24/100  Train: 2.4172  Val: 2.4210  Acc: 31.6%  Gap: +0.0038  Duree: 24s  Reste: 31.1min
+     --> Meilleur modele sauvegarde (val=2.4210)
+  Epoch  25/100  Batch  200/1322  Train Loss: 2.4077
+  Epoch  25/100  Batch  400/1322  Train Loss: 2.4104
+  Epoch  25/100  Batch  600/1322  Train Loss: 2.4121
+  Epoch  25/100  Batch  800/1322  Train Loss: 2.4130
+  Epoch  25/100  Batch 1000/1322  Train Loss: 2.4135
+  Epoch  25/100  Batch 1200/1322  Train Loss: 2.4145
+  Epoch  25/100  Train: 2.4153  Val: 2.4206  Acc: 31.6%  Gap: +0.0053  Duree: 24s  Reste: 30.6min
+     --> Pas d'amelioration (1/15)
+  Epoch  26/100  Batch  200/1322  Train Loss: 2.4072
+  Epoch  26/100  Batch  400/1322  Train Loss: 2.4105
+  Epoch  26/100  Batch  600/1322  Train Loss: 2.4108
+  Epoch  26/100  Batch  800/1322  Train Loss: 2.4117
+  Epoch  26/100  Batch 1000/1322  Train Loss: 2.4119
+  Epoch  26/100  Batch 1200/1322  Train Loss: 2.4128
+  Epoch  26/100  Train: 2.4133  Val: 2.4202  Acc: 31.6%  Gap: +0.0069  Duree: 24s  Reste: 30.2min
+     --> Pas d'amelioration (2/15)
+  Epoch  27/100  Batch  200/1322  Train Loss: 2.4062
+  Epoch  27/100  Batch  400/1322  Train Loss: 2.4079
+  Epoch  27/100  Batch  600/1322  Train Loss: 2.4094
+  Epoch  27/100  Batch  800/1322  Train Loss: 2.4095
+  Epoch  27/100  Batch 1000/1322  Train Loss: 2.4108
+  Epoch  27/100  Batch 1200/1322  Train Loss: 2.4115
+  Epoch  27/100  Train: 2.4119  Val: 2.4195  Acc: 31.6%  Gap: +0.0076  Duree: 24s  Reste: 29.8min
+     --> Meilleur modele sauvegarde (val=2.4195)
+  Epoch  28/100  Batch  200/1322  Train Loss: 2.4054
+  Epoch  28/100  Batch  400/1322  Train Loss: 2.4074
+  Epoch  28/100  Batch  600/1322  Train Loss: 2.4073
+  Epoch  28/100  Batch  800/1322  Train Loss: 2.4079
+  Epoch  28/100  Batch 1000/1322  Train Loss: 2.4085
+  Epoch  28/100  Batch 1200/1322  Train Loss: 2.4093
+  Epoch  28/100  Train: 2.4104  Val: 2.4196  Acc: 31.6%  Gap: +0.0092  Duree: 24s  Reste: 29.4min
+     --> Pas d'amelioration (1/15)
+  Epoch  29/100  Batch  200/1322  Train Loss: 2.3988
+  Epoch  29/100  Batch  400/1322  Train Loss: 2.4030
+  Epoch  29/100  Batch  600/1322  Train Loss: 2.4059
+  Epoch  29/100  Batch  800/1322  Train Loss: 2.4068
+  Epoch  29/100  Batch 1000/1322  Train Loss: 2.4080
+  Epoch  29/100  Batch 1200/1322  Train Loss: 2.4085
+  Epoch  29/100  Train: 2.4087  Val: 2.4196  Acc: 31.6%  Gap: +0.0109  Duree: 24s  Reste: 28.9min
+     --> Pas d'amelioration (2/15)
+  Epoch  30/100  Batch  200/1322  Train Loss: 2.3998
+  Epoch  30/100  Batch  400/1322  Train Loss: 2.4038
+  Epoch  30/100  Batch  600/1322  Train Loss: 2.4037
+  Epoch  30/100  Batch  800/1322  Train Loss: 2.4050
+  Epoch  30/100  Batch 1000/1322  Train Loss: 2.4060
+  Epoch  30/100  Batch 1200/1322  Train Loss: 2.4071
+  Epoch  30/100  Train: 2.4077  Val: 2.4184  Acc: 31.6%  Gap: +0.0106  Duree: 24s  Reste: 28.5min
+     --> Meilleur modele sauvegarde (val=2.4184)
+  Epoch  31/100  Batch  200/1322  Train Loss: 2.4023
+  Epoch  31/100  Batch  400/1322  Train Loss: 2.4034
+  Epoch  31/100  Batch  600/1322  Train Loss: 2.4037
+  Epoch  31/100  Batch  800/1322  Train Loss: 2.4041
+  Epoch  31/100  Batch 1000/1322  Train Loss: 2.4045
+  Epoch  31/100  Batch 1200/1322  Train Loss: 2.4055
+  Epoch  31/100  Train: 2.4061  Val: 2.4182  Acc: 31.6%  Gap: +0.0121  Duree: 24s  Reste: 28.1min
+     --> Pas d'amelioration (1/15)
+  Epoch  32/100  Batch  200/1322  Train Loss: 2.4015
+  Epoch  32/100  Batch  400/1322  Train Loss: 2.4029
+  Epoch  32/100  Batch  600/1322  Train Loss: 2.4026
+  Epoch  32/100  Batch  800/1322  Train Loss: 2.4034
+  Epoch  32/100  Batch 1000/1322  Train Loss: 2.4040
+  Epoch  32/100  Batch 1200/1322  Train Loss: 2.4047
+  Epoch  32/100  Train: 2.4048  Val: 2.4184  Acc: 31.6%  Gap: +0.0136  Duree: 24s  Reste: 27.7min
+     --> Pas d'amelioration (2/15)
+  Epoch  33/100  Batch  200/1322  Train Loss: 2.3985
+  Epoch  33/100  Batch  400/1322  Train Loss: 2.3999
+  Epoch  33/100  Batch  600/1322  Train Loss: 2.4008
+  Epoch  33/100  Batch  800/1322  Train Loss: 2.4021
+  Epoch  33/100  Batch 1000/1322  Train Loss: 2.4034
+  Epoch  33/100  Batch 1200/1322  Train Loss: 2.4038
+  Epoch  33/100  Train: 2.4038  Val: 2.4181  Acc: 31.7%  Gap: +0.0143  Duree: 24s  Reste: 27.3min
+     --> Pas d'amelioration (3/15)
+  Epoch  34/100  Batch  200/1322  Train Loss: 2.3992
+  Epoch  34/100  Batch  400/1322  Train Loss: 2.4010
+  Epoch  34/100  Batch  600/1322  Train Loss: 2.4009
+  Epoch  34/100  Batch  800/1322  Train Loss: 2.4006
+  Epoch  34/100  Batch 1000/1322  Train Loss: 2.4014
+  Epoch  34/100  Batch 1200/1322  Train Loss: 2.4022
+  Epoch  34/100  Train: 2.4026  Val: 2.4166  Acc: 31.8%  Gap: +0.0141  Duree: 24s  Reste: 26.8min
+     --> Meilleur modele sauvegarde (val=2.4166)
+  Epoch  35/100  Batch  200/1322  Train Loss: 2.3937
+  Epoch  35/100  Batch  400/1322  Train Loss: 2.3979
+  Epoch  35/100  Batch  600/1322  Train Loss: 2.3978
+  Epoch  35/100  Batch  800/1322  Train Loss: 2.3990
+  Epoch  35/100  Batch 1000/1322  Train Loss: 2.3998
+  Epoch  35/100  Batch 1200/1322  Train Loss: 2.4006
+  Epoch  35/100  Train: 2.4014  Val: 2.4180  Acc: 31.7%  Gap: +0.0166  Duree: 24s  Reste: 26.4min
+     --> Pas d'amelioration (1/15)
+  Epoch  36/100  Batch  200/1322  Train Loss: 2.3959
+  Epoch  36/100  Batch  400/1322  Train Loss: 2.3983
+  Epoch  36/100  Batch  600/1322  Train Loss: 2.3972
+  Epoch  36/100  Batch  800/1322  Train Loss: 2.3986
+  Epoch  36/100  Batch 1000/1322  Train Loss: 2.3995
+  Epoch  36/100  Batch 1200/1322  Train Loss: 2.3999
+  Epoch  36/100  Train: 2.4000  Val: 2.4175  Acc: 31.8%  Gap: +0.0175  Duree: 24s  Reste: 26.0min
+     --> Pas d'amelioration (2/15)
+  Epoch  37/100  Batch  200/1322  Train Loss: 2.3948
+  Epoch  37/100  Batch  400/1322  Train Loss: 2.3958
+  Epoch  37/100  Batch  600/1322  Train Loss: 2.3962
+  Epoch  37/100  Batch  800/1322  Train Loss: 2.3977
+  Epoch  37/100  Batch 1000/1322  Train Loss: 2.3986
+  Epoch  37/100  Batch 1200/1322  Train Loss: 2.3994
+  Epoch  37/100  Train: 2.3995  Val: 2.4177  Acc: 31.8%  Gap: +0.0183  Duree: 24s  Reste: 25.6min
+     --> Pas d'amelioration (3/15)
+  Epoch  38/100  Batch  200/1322  Train Loss: 2.3912
+  Epoch  38/100  Batch  400/1322  Train Loss: 2.3937
+  Epoch  38/100  Batch  600/1322  Train Loss: 2.3957
+  Epoch  38/100  Batch  800/1322  Train Loss: 2.3960
+  Epoch  38/100  Batch 1000/1322  Train Loss: 2.3972
+  Epoch  38/100  Batch 1200/1322  Train Loss: 2.3980
+  Epoch  38/100  Train: 2.3986  Val: 2.4171  Acc: 31.8%  Gap: +0.0186  Duree: 24s  Reste: 25.2min
+     --> Pas d'amelioration (4/15)
+  Epoch  39/100  Batch  200/1322  Train Loss: 2.3950
+  Epoch  39/100  Batch  400/1322  Train Loss: 2.3943
+  Epoch  39/100  Batch  600/1322  Train Loss: 2.3946
+  Epoch  39/100  Batch  800/1322  Train Loss: 2.3953
+  Epoch  39/100  Batch 1000/1322  Train Loss: 2.3962
+  Epoch  39/100  Batch 1200/1322  Train Loss: 2.3975
+  Epoch  39/100  Train: 2.3975  Val: 2.4180  Acc: 31.8%  Gap: +0.0204  Duree: 24s  Reste: 24.8min
+     --> Pas d'amelioration (5/15)
+  Epoch  40/100  Batch  200/1322  Train Loss: 2.3933
+  Epoch  40/100  Batch  400/1322  Train Loss: 2.3911
+  Epoch  40/100  Batch  600/1322  Train Loss: 2.3927
+  Epoch  40/100  Batch  800/1322  Train Loss: 2.3929
+  Epoch  40/100  Batch 1000/1322  Train Loss: 2.3941
+  Epoch  40/100  Batch 1200/1322  Train Loss: 2.3956
+  Epoch  40/100  Train: 2.3962  Val: 2.4165  Acc: 31.8%  Gap: +0.0203  Duree: 25s  Reste: 24.4min
+     --> Pas d'amelioration (6/15)
+  Epoch  41/100  Batch  200/1322  Train Loss: 2.3877
+  Epoch  41/100  Batch  400/1322  Train Loss: 2.3897
+  Epoch  41/100  Batch  600/1322  Train Loss: 2.3903
+  Epoch  41/100  Batch  800/1322  Train Loss: 2.3921
+  Epoch  41/100  Batch 1000/1322  Train Loss: 2.3934
+  Epoch  41/100  Batch 1200/1322  Train Loss: 2.3943
+  Epoch  41/100  Train: 2.3953  Val: 2.4164  Acc: 31.8%  Gap: +0.0212  Duree: 28s  Reste: 24.0min
+     --> Pas d'amelioration (7/15)
+  Epoch  42/100  Batch  200/1322  Train Loss: 2.3905
+  Epoch  42/100  Batch  400/1322  Train Loss: 2.3906
+  Epoch  42/100  Batch  600/1322  Train Loss: 2.3922
+  Epoch  42/100  Batch  800/1322  Train Loss: 2.3937
+  Epoch  42/100  Batch 1000/1322  Train Loss: 2.3943
+  Epoch  42/100  Batch 1200/1322  Train Loss: 2.3948
+  Epoch  42/100  Train: 2.3951  Val: 2.4167  Acc: 31.8%  Gap: +0.0216  Duree: 28s  Reste: 23.7min
+     --> Pas d'amelioration (8/15)
+  Epoch  43/100  Batch  200/1322  Train Loss: 2.3871
+  Epoch  43/100  Batch  400/1322  Train Loss: 2.3910
+  Epoch  43/100  Batch  600/1322  Train Loss: 2.3902
+  Epoch  43/100  Batch  800/1322  Train Loss: 2.3908
+  Epoch  43/100  Batch 1000/1322  Train Loss: 2.3921
+  Epoch  43/100  Batch 1200/1322  Train Loss: 2.3931
+  Epoch  43/100  Train: 2.3939  Val: 2.4161  Acc: 31.8%  Gap: +0.0222  Duree: 28s  Reste: 23.4min
+     --> Pas d'amelioration (9/15)
+  Epoch  44/100  Batch  200/1322  Train Loss: 2.3868
+  Epoch  44/100  Batch  400/1322  Train Loss: 2.3898
+  Epoch  44/100  Batch  600/1322  Train Loss: 2.3892
+  Epoch  44/100  Batch  800/1322  Train Loss: 2.3900
+  Epoch  44/100  Batch 1000/1322  Train Loss: 2.3920
+  Epoch  44/100  Batch 1200/1322  Train Loss: 2.3929
+  Epoch  44/100  Train: 2.3932  Val: 2.4173  Acc: 31.8%  Gap: +0.0240  Duree: 28s  Reste: 23.0min
+     --> Pas d'amelioration (10/15)
+  Epoch  45/100  Batch  200/1322  Train Loss: 2.3848
+  Epoch  45/100  Batch  400/1322  Train Loss: 2.3871
+  Epoch  45/100  Batch  600/1322  Train Loss: 2.3892
+  Epoch  45/100  Batch  800/1322  Train Loss: 2.3884
+  Epoch  45/100  Batch 1000/1322  Train Loss: 2.3904
+  Epoch  45/100  Batch 1200/1322  Train Loss: 2.3915
+  Epoch  45/100  Train: 2.3923  Val: 2.4166  Acc: 31.8%  Gap: +0.0243  Duree: 28s  Reste: 22.7min
+     --> Pas d'amelioration (11/15)
+  Epoch  46/100  Batch  200/1322  Train Loss: 2.3891
+  Epoch  46/100  Batch  400/1322  Train Loss: 2.3884
+  Epoch  46/100  Batch  600/1322  Train Loss: 2.3892
+  Epoch  46/100  Batch  800/1322  Train Loss: 2.3894
+  Epoch  46/100  Batch 1000/1322  Train Loss: 2.3910
+  Epoch  46/100  Batch 1200/1322  Train Loss: 2.3914
+  Epoch  46/100  Train: 2.3915  Val: 2.4164  Acc: 31.8%  Gap: +0.0250  Duree: 28s  Reste: 22.3min
+     --> Pas d'amelioration (12/15)
+  Epoch  47/100  Batch  200/1322  Train Loss: 2.3845
+  Epoch  47/100  Batch  400/1322  Train Loss: 2.3861
+  Epoch  47/100  Batch  600/1322  Train Loss: 2.3878
+  Epoch  47/100  Batch  800/1322  Train Loss: 2.3898
+  Epoch  47/100  Batch 1000/1322  Train Loss: 2.3903
+  Epoch  47/100  Batch 1200/1322  Train Loss: 2.3906
+  Epoch  47/100  Train: 2.3910  Val: 2.4163  Acc: 31.8%  Gap: +0.0253  Duree: 28s  Reste: 22.0min
+     --> Pas d'amelioration (13/15)
+  Epoch  48/100  Batch  200/1322  Train Loss: 2.3825
+  Epoch  48/100  Batch  400/1322  Train Loss: 2.3862
+  Epoch  48/100  Batch  600/1322  Train Loss: 2.3867
+  Epoch  48/100  Batch  800/1322  Train Loss: 2.3879
+  Epoch  48/100  Batch 1000/1322  Train Loss: 2.3882
+  Epoch  48/100  Batch 1200/1322  Train Loss: 2.3891
+  Epoch  48/100  Train: 2.3901  Val: 2.4163  Acc: 31.8%  Gap: +0.0262  Duree: 26s  Reste: 21.6min
+     --> Pas d'amelioration (14/15)
+  Epoch  49/100  Batch  200/1322  Train Loss: 2.3824
+  Epoch  49/100  Batch  400/1322  Train Loss: 2.3842
+  Epoch  49/100  Batch  600/1322  Train Loss: 2.3851
+  Epoch  49/100  Batch  800/1322  Train Loss: 2.3866
+  Epoch  49/100  Batch 1000/1322  Train Loss: 2.3877
+  Epoch  49/100  Batch 1200/1322  Train Loss: 2.3891
+  Epoch  49/100  Train: 2.3899  Val: 2.4159  Acc: 31.8%  Gap: +0.0260  Duree: 24s  Reste: 21.1min
+     --> Pas d'amelioration (15/15)
+
+  [STOP] Early stopping a l'epoch 49
+         Meilleur epoch : 34  val=2.4166
+
+  Termine : 49 epochs  |  Meilleur epoch : 34  |  Meilleure val loss : 2.4166
+
+  Modele sauvegarde : results_full_version1/lstm.pth
+  Temps total       : 20.3 min
+
+============================================================
+  ENTRAINEMENT GRU
+============================================================
+  Parametres : 1,122,527
+  Epoch   1/100  Batch  200/1322  Train Loss: 3.0635
+  Epoch   1/100  Batch  400/1322  Train Loss: 2.9293
+  Epoch   1/100  Batch  600/1322  Train Loss: 2.8654
+  Epoch   1/100  Batch  800/1322  Train Loss: 2.8235
+  Epoch   1/100  Batch 1000/1322  Train Loss: 2.7933
+  Epoch   1/100  Batch 1200/1322  Train Loss: 2.7695
+  Epoch   1/100  Train: 2.7574  Val: 2.5937  Acc: 26.9%  Gap: -0.1637  Duree: 22s  Reste: 35.5min
+     --> Meilleur modele sauvegarde (val=2.5937)
+  Epoch   2/100  Batch  200/1322  Train Loss: 2.6256
+  Epoch   2/100  Batch  400/1322  Train Loss: 2.6199
+  Epoch   2/100  Batch  600/1322  Train Loss: 2.6164
+  Epoch   2/100  Batch  800/1322  Train Loss: 2.6127
+  Epoch   2/100  Batch 1000/1322  Train Loss: 2.6088
+  Epoch   2/100  Batch 1200/1322  Train Loss: 2.6049
+  Epoch   2/100  Train: 2.6026  Val: 2.5378  Acc: 28.4%  Gap: -0.0648  Duree: 21s  Reste: 35.1min
+     --> Meilleur modele sauvegarde (val=2.5378)
+  Epoch   3/100  Batch  200/1322  Train Loss: 2.5693
+  Epoch   3/100  Batch  400/1322  Train Loss: 2.5683
+  Epoch   3/100  Batch  600/1322  Train Loss: 2.5676
+  Epoch   3/100  Batch  800/1322  Train Loss: 2.5662
+  Epoch   3/100  Batch 1000/1322  Train Loss: 2.5653
+  Epoch   3/100  Batch 1200/1322  Train Loss: 2.5647
+  Epoch   3/100  Train: 2.5638  Val: 2.5132  Acc: 29.2%  Gap: -0.0506  Duree: 21s  Reste: 34.7min
+     --> Meilleur modele sauvegarde (val=2.5132)
+  Epoch   4/100  Batch  200/1322  Train Loss: 2.5443
+  Epoch   4/100  Batch  400/1322  Train Loss: 2.5445
+  Epoch   4/100  Batch  600/1322  Train Loss: 2.5436
+  Epoch   4/100  Batch  800/1322  Train Loss: 2.5436
+  Epoch   4/100  Batch 1000/1322  Train Loss: 2.5430
+  Epoch   4/100  Batch 1200/1322  Train Loss: 2.5426
+  Epoch   4/100  Train: 2.5426  Val: 2.4965  Acc: 29.6%  Gap: -0.0461  Duree: 22s  Reste: 34.5min
+     --> Meilleur modele sauvegarde (val=2.4965)
+  Epoch   5/100  Batch  200/1322  Train Loss: 2.5277
+  Epoch   5/100  Batch  400/1322  Train Loss: 2.5293
+  Epoch   5/100  Batch  600/1322  Train Loss: 2.5296
+  Epoch   5/100  Batch  800/1322  Train Loss: 2.5286
+  Epoch   5/100  Batch 1000/1322  Train Loss: 2.5288
+  Epoch   5/100  Batch 1200/1322  Train Loss: 2.5287
+  Epoch   5/100  Train: 2.5286  Val: 2.4881  Acc: 29.9%  Gap: -0.0406  Duree: 21s  Reste: 34.1min
+     --> Meilleur modele sauvegarde (val=2.4881)
+  Epoch   6/100  Batch  200/1322  Train Loss: 2.5152
+  Epoch   6/100  Batch  400/1322  Train Loss: 2.5154
+  Epoch   6/100  Batch  600/1322  Train Loss: 2.5164
+  Epoch   6/100  Batch  800/1322  Train Loss: 2.5171
+  Epoch   6/100  Batch 1000/1322  Train Loss: 2.5175
+  Epoch   6/100  Batch 1200/1322  Train Loss: 2.5182
+  Epoch   6/100  Train: 2.5188  Val: 2.4810  Acc: 30.1%  Gap: -0.0378  Duree: 21s  Reste: 33.8min
+     --> Meilleur modele sauvegarde (val=2.4810)
+  Epoch   7/100  Batch  200/1322  Train Loss: 2.5044
+  Epoch   7/100  Batch  400/1322  Train Loss: 2.5062
+  Epoch   7/100  Batch  600/1322  Train Loss: 2.5085
+  Epoch   7/100  Batch  800/1322  Train Loss: 2.5097
+  Epoch   7/100  Batch 1000/1322  Train Loss: 2.5106
+  Epoch   7/100  Batch 1200/1322  Train Loss: 2.5108
+  Epoch   7/100  Train: 2.5115  Val: 2.4752  Acc: 30.3%  Gap: -0.0363  Duree: 21s  Reste: 33.4min
+     --> Meilleur modele sauvegarde (val=2.4752)
+  Epoch   8/100  Batch  200/1322  Train Loss: 2.5002
+  Epoch   8/100  Batch  400/1322  Train Loss: 2.5015
+  Epoch   8/100  Batch  600/1322  Train Loss: 2.5032
+  Epoch   8/100  Batch  800/1322  Train Loss: 2.5036
+  Epoch   8/100  Batch 1000/1322  Train Loss: 2.5045
+  Epoch   8/100  Batch 1200/1322  Train Loss: 2.5056
+  Epoch   8/100  Train: 2.5056  Val: 2.4726  Acc: 30.3%  Gap: -0.0329  Duree: 21s  Reste: 33.0min
+     --> Meilleur modele sauvegarde (val=2.4726)
+  Epoch   9/100  Batch  200/1322  Train Loss: 2.4975
+  Epoch   9/100  Batch  400/1322  Train Loss: 2.5007
+  Epoch   9/100  Batch  600/1322  Train Loss: 2.5007
+  Epoch   9/100  Batch  800/1322  Train Loss: 2.5018
+  Epoch   9/100  Batch 1000/1322  Train Loss: 2.5013
+  Epoch   9/100  Batch 1200/1322  Train Loss: 2.5015
+  Epoch   9/100  Train: 2.5014  Val: 2.4702  Acc: 30.4%  Gap: -0.0312  Duree: 22s  Reste: 32.7min
+     --> Meilleur modele sauvegarde (val=2.4702)
+  Epoch  10/100  Batch  200/1322  Train Loss: 2.4961
+  Epoch  10/100  Batch  400/1322  Train Loss: 2.4962
+  Epoch  10/100  Batch  600/1322  Train Loss: 2.4968
+  Epoch  10/100  Batch  800/1322  Train Loss: 2.4968
+  Epoch  10/100  Batch 1000/1322  Train Loss: 2.4970
+  Epoch  10/100  Batch 1200/1322  Train Loss: 2.4975
+  Epoch  10/100  Train: 2.4978  Val: 2.4677  Acc: 30.4%  Gap: -0.0301  Duree: 21s  Reste: 32.3min
+     --> Meilleur modele sauvegarde (val=2.4677)
+  Epoch  11/100  Batch  200/1322  Train Loss: 2.4905
+  Epoch  11/100  Batch  400/1322  Train Loss: 2.4936
+  Epoch  11/100  Batch  600/1322  Train Loss: 2.4941
+  Epoch  11/100  Batch  800/1322  Train Loss: 2.4938
+  Epoch  11/100  Batch 1000/1322  Train Loss: 2.4944
+  Epoch  11/100  Batch 1200/1322  Train Loss: 2.4948
+  Epoch  11/100  Train: 2.4950  Val: 2.4648  Acc: 30.5%  Gap: -0.0302  Duree: 21s  Reste: 31.9min
+     --> Meilleur modele sauvegarde (val=2.4648)
+  Epoch  12/100  Batch  200/1322  Train Loss: 2.4875
+  Epoch  12/100  Batch  400/1322  Train Loss: 2.4913
+  Epoch  12/100  Batch  600/1322  Train Loss: 2.4915
+  Epoch  12/100  Batch  800/1322  Train Loss: 2.4912
+  Epoch  12/100  Batch 1000/1322  Train Loss: 2.4925
+  Epoch  12/100  Batch 1200/1322  Train Loss: 2.4930
+  Epoch  12/100  Train: 2.4928  Val: 2.4632  Acc: 30.6%  Gap: -0.0296  Duree: 23s  Reste: 31.8min
+     --> Meilleur modele sauvegarde (val=2.4632)
+  Epoch  13/100  Batch  200/1322  Train Loss: 2.4808
+  Epoch  13/100  Batch  400/1322  Train Loss: 2.4848
+  Epoch  13/100  Batch  600/1322  Train Loss: 2.4884
+  Epoch  13/100  Batch  800/1322  Train Loss: 2.4896
+  Epoch  13/100  Batch 1000/1322  Train Loss: 2.4898
+  Epoch  13/100  Batch 1200/1322  Train Loss: 2.4901
+  Epoch  13/100  Train: 2.4903  Val: 2.4618  Acc: 30.6%  Gap: -0.0285  Duree: 23s  Reste: 31.5min
+     --> Meilleur modele sauvegarde (val=2.4618)
+  Epoch  14/100  Batch  200/1322  Train Loss: 2.4878
+  Epoch  14/100  Batch  400/1322  Train Loss: 2.4866
+  Epoch  14/100  Batch  600/1322  Train Loss: 2.4872
+  Epoch  14/100  Batch  800/1322  Train Loss: 2.4874
+  Epoch  14/100  Batch 1000/1322  Train Loss: 2.4882
+  Epoch  14/100  Batch 1200/1322  Train Loss: 2.4879
+  Epoch  14/100  Train: 2.4884  Val: 2.4618  Acc: 30.7%  Gap: -0.0266  Duree: 21s  Reste: 31.2min
+     --> Pas d'amelioration (1/15)
+  Epoch  15/100  Batch  200/1322  Train Loss: 2.4823
+  Epoch  15/100  Batch  400/1322  Train Loss: 2.4820
+  Epoch  15/100  Batch  600/1322  Train Loss: 2.4836
+  Epoch  15/100  Batch  800/1322  Train Loss: 2.4847
+  Epoch  15/100  Batch 1000/1322  Train Loss: 2.4852
+  Epoch  15/100  Batch 1200/1322  Train Loss: 2.4866
+  Epoch  15/100  Train: 2.4871  Val: 2.4603  Acc: 30.6%  Gap: -0.0268  Duree: 21s  Reste: 30.8min
+     --> Meilleur modele sauvegarde (val=2.4603)
+  Epoch  16/100  Batch  200/1322  Train Loss: 2.4816
+  Epoch  16/100  Batch  400/1322  Train Loss: 2.4829
+  Epoch  16/100  Batch  600/1322  Train Loss: 2.4825
+  Epoch  16/100  Batch  800/1322  Train Loss: 2.4843
+  Epoch  16/100  Batch 1000/1322  Train Loss: 2.4851
+  Epoch  16/100  Batch 1200/1322  Train Loss: 2.4854
+  Epoch  16/100  Train: 2.4854  Val: 2.4603  Acc: 30.7%  Gap: -0.0251  Duree: 22s  Reste: 30.4min
+     --> Pas d'amelioration (1/15)
+  Epoch  17/100  Batch  200/1322  Train Loss: 2.4772
+  Epoch  17/100  Batch  400/1322  Train Loss: 2.4801
+  Epoch  17/100  Batch  600/1322  Train Loss: 2.4816
+  Epoch  17/100  Batch  800/1322  Train Loss: 2.4826
+  Epoch  17/100  Batch 1000/1322  Train Loss: 2.4836
+  Epoch  17/100  Batch 1200/1322  Train Loss: 2.4840
+  Epoch  17/100  Train: 2.4846  Val: 2.4591  Acc: 30.6%  Gap: -0.0254  Duree: 23s  Reste: 30.1min
+     --> Meilleur modele sauvegarde (val=2.4591)
+  Epoch  18/100  Batch  200/1322  Train Loss: 2.4767
+  Epoch  18/100  Batch  400/1322  Train Loss: 2.4779
+  Epoch  18/100  Batch  600/1322  Train Loss: 2.4805
+  Epoch  18/100  Batch  800/1322  Train Loss: 2.4814
+  Epoch  18/100  Batch 1000/1322  Train Loss: 2.4819
+  Epoch  18/100  Batch 1200/1322  Train Loss: 2.4831
+  Epoch  18/100  Train: 2.4834  Val: 2.4600  Acc: 30.7%  Gap: -0.0234  Duree: 24s  Reste: 29.9min
+     --> Pas d'amelioration (1/15)
+  Epoch  19/100  Batch  200/1322  Train Loss: 2.4756
+  Epoch  19/100  Batch  400/1322  Train Loss: 2.4799
+  Epoch  19/100  Batch  600/1322  Train Loss: 2.4804
+  Epoch  19/100  Batch  800/1322  Train Loss: 2.4820
+  Epoch  19/100  Batch 1000/1322  Train Loss: 2.4823
+  Epoch  19/100  Batch 1200/1322  Train Loss: 2.4829
+  Epoch  19/100  Train: 2.4830  Val: 2.4593  Acc: 30.7%  Gap: -0.0237  Duree: 24s  Reste: 29.7min
+     --> Pas d'amelioration (2/15)
+  Epoch  20/100  Batch  200/1322  Train Loss: 2.4774
+  Epoch  20/100  Batch  400/1322  Train Loss: 2.4789
+  Epoch  20/100  Batch  600/1322  Train Loss: 2.4807
+  Epoch  20/100  Batch  800/1322  Train Loss: 2.4808
+  Epoch  20/100  Batch 1000/1322  Train Loss: 2.4816
+  Epoch  20/100  Batch 1200/1322  Train Loss: 2.4820
+  Epoch  20/100  Train: 2.4825  Val: 2.4574  Acc: 30.7%  Gap: -0.0251  Duree: 24s  Reste: 29.5min
+     --> Meilleur modele sauvegarde (val=2.4574)
+  Epoch  21/100  Batch  200/1322  Train Loss: 2.4741
+  Epoch  21/100  Batch  400/1322  Train Loss: 2.4764
+  Epoch  21/100  Batch  600/1322  Train Loss: 2.4789
+  Epoch  21/100  Batch  800/1322  Train Loss: 2.4814
+  Epoch  21/100  Batch 1000/1322  Train Loss: 2.4811
+  Epoch  21/100  Batch 1200/1322  Train Loss: 2.4815
+  Epoch  21/100  Train: 2.4817  Val: 2.4584  Acc: 30.7%  Gap: -0.0232  Duree: 24s  Reste: 29.2min
+     --> Pas d'amelioration (1/15)
+  Epoch  22/100  Batch  200/1322  Train Loss: 2.4793
+  Epoch  22/100  Batch  400/1322  Train Loss: 2.4778
+  Epoch  22/100  Batch  600/1322  Train Loss: 2.4789
+  Epoch  22/100  Batch  800/1322  Train Loss: 2.4789
+  Epoch  22/100  Batch 1000/1322  Train Loss: 2.4797
+  Epoch  22/100  Batch 1200/1322  Train Loss: 2.4806
+  Epoch  22/100  Train: 2.4810  Val: 2.4568  Acc: 30.7%  Gap: -0.0241  Duree: 24s  Reste: 29.0min
+     --> Pas d'amelioration (2/15)
+  Epoch  23/100  Batch  200/1322  Train Loss: 2.4747
+  Epoch  23/100  Batch  400/1322  Train Loss: 2.4770
+  Epoch  23/100  Batch  600/1322  Train Loss: 2.4774
+  Epoch  23/100  Batch  800/1322  Train Loss: 2.4789
+  Epoch  23/100  Batch 1000/1322  Train Loss: 2.4794
+  Epoch  23/100  Batch 1200/1322  Train Loss: 2.4805
+  Epoch  23/100  Train: 2.4807  Val: 2.4575  Acc: 30.8%  Gap: -0.0232  Duree: 24s  Reste: 28.7min
+     --> Pas d'amelioration (3/15)
+  Epoch  24/100  Batch  200/1322  Train Loss: 2.4764
+  Epoch  24/100  Batch  400/1322  Train Loss: 2.4773
+  Epoch  24/100  Batch  600/1322  Train Loss: 2.4781
+  Epoch  24/100  Batch  800/1322  Train Loss: 2.4789
+  Epoch  24/100  Batch 1000/1322  Train Loss: 2.4803
+  Epoch  24/100  Batch 1200/1322  Train Loss: 2.4805
+  Epoch  24/100  Train: 2.4803  Val: 2.4583  Acc: 30.7%  Gap: -0.0219  Duree: 24s  Reste: 28.4min
+     --> Pas d'amelioration (4/15)
+  Epoch  25/100  Batch  200/1322  Train Loss: 2.4780
+  Epoch  25/100  Batch  400/1322  Train Loss: 2.4803
+  Epoch  25/100  Batch  600/1322  Train Loss: 2.4801
+  Epoch  25/100  Batch  800/1322  Train Loss: 2.4795
+  Epoch  25/100  Batch 1000/1322  Train Loss: 2.4799
+  Epoch  25/100  Batch 1200/1322  Train Loss: 2.4805
+  Epoch  25/100  Train: 2.4804  Val: 2.4578  Acc: 30.8%  Gap: -0.0226  Duree: 24s  Reste: 28.1min
+     --> Pas d'amelioration (5/15)
+  Epoch  26/100  Batch  200/1322  Train Loss: 2.4762
+  Epoch  26/100  Batch  400/1322  Train Loss: 2.4747
+  Epoch  26/100  Batch  600/1322  Train Loss: 2.4771
+  Epoch  26/100  Batch  800/1322  Train Loss: 2.4787
+  Epoch  26/100  Batch 1000/1322  Train Loss: 2.4793
+  Epoch  26/100  Batch 1200/1322  Train Loss: 2.4797
+  Epoch  26/100  Train: 2.4800  Val: 2.4584  Acc: 30.7%  Gap: -0.0217  Duree: 24s  Reste: 27.8min
+     --> Pas d'amelioration (6/15)
+  Epoch  27/100  Batch  200/1322  Train Loss: 2.4767
+  Epoch  27/100  Batch  400/1322  Train Loss: 2.4789
+  Epoch  27/100  Batch  600/1322  Train Loss: 2.4792
+  Epoch  27/100  Batch  800/1322  Train Loss: 2.4788
+  Epoch  27/100  Batch 1000/1322  Train Loss: 2.4792
+  Epoch  27/100  Batch 1200/1322  Train Loss: 2.4799
+  Epoch  27/100  Train: 2.4799  Val: 2.4576  Acc: 30.7%  Gap: -0.0224  Duree: 24s  Reste: 27.5min
+     --> Pas d'amelioration (7/15)
+  Epoch  28/100  Batch  200/1322  Train Loss: 2.4736
+  Epoch  28/100  Batch  400/1322  Train Loss: 2.4773
+  Epoch  28/100  Batch  600/1322  Train Loss: 2.4773
+  Epoch  28/100  Batch  800/1322  Train Loss: 2.4775
+  Epoch  28/100  Batch 1000/1322  Train Loss: 2.4791
+  Epoch  28/100  Batch 1200/1322  Train Loss: 2.4795
+  Epoch  28/100  Train: 2.4800  Val: 2.4574  Acc: 30.8%  Gap: -0.0226  Duree: 24s  Reste: 27.2min
+     --> Pas d'amelioration (8/15)
+  Epoch  29/100  Batch  200/1322  Train Loss: 2.4720
+  Epoch  29/100  Batch  400/1322  Train Loss: 2.4771
+  Epoch  29/100  Batch  600/1322  Train Loss: 2.4774
+  Epoch  29/100  Batch  800/1322  Train Loss: 2.4788
+  Epoch  29/100  Batch 1000/1322  Train Loss: 2.4798
+  Epoch  29/100  Batch 1200/1322  Train Loss: 2.4795
+  Epoch  29/100  Train: 2.4801  Val: 2.4577  Acc: 30.7%  Gap: -0.0224  Duree: 24s  Reste: 26.8min
+     --> Pas d'amelioration (9/15)
+  Epoch  30/100  Batch  200/1322  Train Loss: 2.4770
+  Epoch  30/100  Batch  400/1322  Train Loss: 2.4766
+  Epoch  30/100  Batch  600/1322  Train Loss: 2.4780
+  Epoch  30/100  Batch  800/1322  Train Loss: 2.4785
+  Epoch  30/100  Batch 1000/1322  Train Loss: 2.4798
+  Epoch  30/100  Batch 1200/1322  Train Loss: 2.4799
+  Epoch  30/100  Train: 2.4803  Val: 2.4572  Acc: 30.8%  Gap: -0.0231  Duree: 24s  Reste: 26.5min
+     --> Pas d'amelioration (10/15)
+  Epoch  31/100  Batch  200/1322  Train Loss: 2.4796
+  Epoch  31/100  Batch  400/1322  Train Loss: 2.4792
+  Epoch  31/100  Batch  600/1322  Train Loss: 2.4790
+  Epoch  31/100  Batch  800/1322  Train Loss: 2.4797
+  Epoch  31/100  Batch 1000/1322  Train Loss: 2.4799
+  Epoch  31/100  Batch 1200/1322  Train Loss: 2.4799
+  Epoch  31/100  Train: 2.4803  Val: 2.4571  Acc: 30.8%  Gap: -0.0231  Duree: 24s  Reste: 26.2min
+     --> Pas d'amelioration (11/15)
+  Epoch  32/100  Batch  200/1322  Train Loss: 2.4756
+  Epoch  32/100  Batch  400/1322  Train Loss: 2.4775
+  Epoch  32/100  Batch  600/1322  Train Loss: 2.4780
+  Epoch  32/100  Batch  800/1322  Train Loss: 2.4797
+  Epoch  32/100  Batch 1000/1322  Train Loss: 2.4795
+  Epoch  32/100  Batch 1200/1322  Train Loss: 2.4804
+  Epoch  32/100  Train: 2.4809  Val: 2.4585  Acc: 30.7%  Gap: -0.0225  Duree: 24s  Reste: 25.8min
+     --> Pas d'amelioration (12/15)
+  Epoch  33/100  Batch  200/1322  Train Loss: 2.4773
+  Epoch  33/100  Batch  400/1322  Train Loss: 2.4774
+  Epoch  33/100  Batch  600/1322  Train Loss: 2.4781
+  Epoch  33/100  Batch  800/1322  Train Loss: 2.4785
+  Epoch  33/100  Batch 1000/1322  Train Loss: 2.4794
+  Epoch  33/100  Batch 1200/1322  Train Loss: 2.4800
+  Epoch  33/100  Train: 2.4801  Val: 2.4576  Acc: 30.7%  Gap: -0.0225  Duree: 25s  Reste: 25.5min
+     --> Pas d'amelioration (13/15)
+  Epoch  34/100  Batch  200/1322  Train Loss: 2.4749
+  Epoch  34/100  Batch  400/1322  Train Loss: 2.4751
+  Epoch  34/100  Batch  600/1322  Train Loss: 2.4770
+  Epoch  34/100  Batch  800/1322  Train Loss: 2.4783
+  Epoch  34/100  Batch 1000/1322  Train Loss: 2.4787
+  Epoch  34/100  Batch 1200/1322  Train Loss: 2.4800
+  Epoch  34/100  Train: 2.4803  Val: 2.4574  Acc: 30.8%  Gap: -0.0229  Duree: 24s  Reste: 25.2min
+     --> Pas d'amelioration (14/15)
+  Epoch  35/100  Batch  200/1322  Train Loss: 2.4798
+  Epoch  35/100  Batch  400/1322  Train Loss: 2.4795
+  Epoch  35/100  Batch  600/1322  Train Loss: 2.4781
+  Epoch  35/100  Batch  800/1322  Train Loss: 2.4790
+  Epoch  35/100  Batch 1000/1322  Train Loss: 2.4799
+  Epoch  35/100  Batch 1200/1322  Train Loss: 2.4803
+  Epoch  35/100  Train: 2.4804  Val: 2.4578  Acc: 30.7%  Gap: -0.0226  Duree: 24s  Reste: 24.8min
+     --> Pas d'amelioration (15/15)
+
+  [STOP] Early stopping a l'epoch 35
+         Meilleur epoch : 20  val=2.4574
+
+  Termine : 35 epochs  |  Meilleur epoch : 20  |  Meilleure val loss : 2.4574
+
+  Modele sauvegarde : results_full_version1/gru.pth
+  Temps total       : 13.4 min
+============================================
+  FIN : Sat Mar 28 15:26:46 CET 2026
+============================================

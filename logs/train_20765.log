@@ -1,0 +1,182 @@
+============================================
+  JOB ID     : 20765
+  NOEUD      : heracles
+  GPU        : 0
+  DEBUT      : Mon Mar 30 00:16:09 CEST 2026
+============================================
+Mon Mar 30 00:16:11 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:AF:00.0 Off |                    0 |
+| N/A   37C    P0               27W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+--- DEVICE: cuda ---
+Lecture de train.txt...
+Terminé en 0.10s | 375,853 lignes chargées.
+Vocabulaire : 95 caractères uniques.
+
+--- Entraînement du modèle : GRU ---
+Epoch  1 | Batch 150/368 | Loss: 2.7753 | Acc: 19.57%
+Epoch  1 | Batch 300/368 | Loss: 2.6833 | Acc: 21.54%
+✅ GRU Epoch 1 terminée | Loss: 2.8263 | Acc: 22.11% | Temps: 13.0s
+Epoch  2 | Batch 150/368 | Loss: 2.6293 | Acc: 25.60%
+Epoch  2 | Batch 300/368 | Loss: 2.5916 | Acc: 26.02%
+✅ GRU Epoch 2 terminée | Loss: 2.6214 | Acc: 26.18% | Temps: 12.2s
+Epoch  3 | Batch 150/368 | Loss: 2.5700 | Acc: 27.40%
+Epoch  3 | Batch 300/368 | Loss: 2.5351 | Acc: 27.60%
+✅ GRU Epoch 3 terminée | Loss: 2.5656 | Acc: 27.68% | Temps: 12.2s
+Epoch  4 | Batch 150/368 | Loss: 2.5633 | Acc: 28.39%
+Epoch  4 | Batch 300/368 | Loss: 2.5271 | Acc: 28.50%
+✅ GRU Epoch 4 terminée | Loss: 2.5344 | Acc: 28.54% | Temps: 12.2s
+Epoch  5 | Batch 150/368 | Loss: 2.5130 | Acc: 29.02%
+Epoch  5 | Batch 300/368 | Loss: 2.5320 | Acc: 29.06%
+✅ GRU Epoch 5 terminée | Loss: 2.5121 | Acc: 29.09% | Temps: 12.1s
+Epoch  6 | Batch 150/368 | Loss: 2.5248 | Acc: 29.41%
+Epoch  6 | Batch 300/368 | Loss: 2.5000 | Acc: 29.47%
+✅ GRU Epoch 6 terminée | Loss: 2.4962 | Acc: 29.49% | Temps: 12.2s
+Epoch  7 | Batch 150/368 | Loss: 2.4722 | Acc: 29.72%
+Epoch  7 | Batch 300/368 | Loss: 2.4826 | Acc: 29.78%
+✅ GRU Epoch 7 terminée | Loss: 2.4842 | Acc: 29.79% | Temps: 12.2s
+Epoch  8 | Batch 150/368 | Loss: 2.4934 | Acc: 30.01%
+Epoch  8 | Batch 300/368 | Loss: 2.4905 | Acc: 30.03%
+✅ GRU Epoch 8 terminée | Loss: 2.4747 | Acc: 30.02% | Temps: 12.1s
+Epoch  9 | Batch 150/368 | Loss: 2.4758 | Acc: 30.21%
+Epoch  9 | Batch 300/368 | Loss: 2.4673 | Acc: 30.23%
+✅ GRU Epoch 9 terminée | Loss: 2.4662 | Acc: 30.24% | Temps: 12.2s
+Epoch 10 | Batch 150/368 | Loss: 2.4565 | Acc: 30.40%
+Epoch 10 | Batch 300/368 | Loss: 2.4554 | Acc: 30.42%
+✅ GRU Epoch 10 terminée | Loss: 2.4589 | Acc: 30.43% | Temps: 12.2s
+Epoch 11 | Batch 150/368 | Loss: 2.4555 | Acc: 30.56%
+Epoch 11 | Batch 300/368 | Loss: 2.4585 | Acc: 30.55%
+✅ GRU Epoch 11 terminée | Loss: 2.4531 | Acc: 30.55% | Temps: 12.2s
+Epoch 12 | Batch 150/368 | Loss: 2.4485 | Acc: 30.70%
+Epoch 12 | Batch 300/368 | Loss: 2.4228 | Acc: 30.68%
+✅ GRU Epoch 12 terminée | Loss: 2.4472 | Acc: 30.69% | Temps: 12.1s
+Epoch 13 | Batch 150/368 | Loss: 2.4473 | Acc: 30.80%
+Epoch 13 | Batch 300/368 | Loss: 2.4663 | Acc: 30.79%
+✅ GRU Epoch 13 terminée | Loss: 2.4428 | Acc: 30.79% | Temps: 12.1s
+Epoch 14 | Batch 150/368 | Loss: 2.4485 | Acc: 30.90%
+Epoch 14 | Batch 300/368 | Loss: 2.4490 | Acc: 30.91%
+✅ GRU Epoch 14 terminée | Loss: 2.4377 | Acc: 30.91% | Temps: 12.2s
+Epoch 15 | Batch 150/368 | Loss: 2.4154 | Acc: 31.05%
+Epoch 15 | Batch 300/368 | Loss: 2.4372 | Acc: 31.03%
+✅ GRU Epoch 15 terminée | Loss: 2.4345 | Acc: 31.01% | Temps: 12.2s
+Epoch 16 | Batch 150/368 | Loss: 2.4269 | Acc: 31.16%
+Epoch 16 | Batch 300/368 | Loss: 2.4369 | Acc: 31.10%
+✅ GRU Epoch 16 terminée | Loss: 2.4307 | Acc: 31.09% | Temps: 12.1s
+Epoch 17 | Batch 150/368 | Loss: 2.4048 | Acc: 31.16%
+Epoch 17 | Batch 300/368 | Loss: 2.4017 | Acc: 31.15%
+✅ GRU Epoch 17 terminée | Loss: 2.4274 | Acc: 31.15% | Temps: 12.2s
+Epoch 18 | Batch 150/368 | Loss: 2.4235 | Acc: 31.23%
+Epoch 18 | Batch 300/368 | Loss: 2.4454 | Acc: 31.23%
+✅ GRU Epoch 18 terminée | Loss: 2.4239 | Acc: 31.23% | Temps: 12.2s
+Epoch 19 | Batch 150/368 | Loss: 2.4257 | Acc: 31.31%
+Epoch 19 | Batch 300/368 | Loss: 2.4214 | Acc: 31.31%
+✅ GRU Epoch 19 terminée | Loss: 2.4215 | Acc: 31.32% | Temps: 12.2s
+Epoch 20 | Batch 150/368 | Loss: 2.4044 | Acc: 31.38%
+Epoch 20 | Batch 300/368 | Loss: 2.4172 | Acc: 31.36%
+✅ GRU Epoch 20 terminée | Loss: 2.4192 | Acc: 31.37% | Temps: 12.1s
+
+--- Génération avec GRU ---
+✍️ Génération de 10000 mots de passe (10kkkk_gru.txt)...
+  Progression: 20%
+  Progression: 40%
+  Progression: 60%
+  Progression: 80%
+  Progression: 100%
+Terminé en 42.81s
+✍️ Génération de 100000 mots de passe (100kkkk.txt)...
+  Progression: 20%
+  Progression: 40%
+  Progression: 60%
+  Progression: 80%
+  Progression: 100%
+Terminé en 428.11s
+
+--- Entraînement du modèle : LSTM ---
+Epoch  1 | Batch 150/368 | Loss: 2.8562 | Acc: 18.10%
+Epoch  1 | Batch 300/368 | Loss: 2.7398 | Acc: 19.99%
+✅ LSTM Epoch 1 terminée | Loss: 2.9117 | Acc: 20.57% | Temps: 13.0s
+Epoch  2 | Batch 150/368 | Loss: 2.6621 | Acc: 24.04%
+Epoch  2 | Batch 300/368 | Loss: 2.6272 | Acc: 24.56%
+✅ LSTM Epoch 2 terminée | Loss: 2.6728 | Acc: 24.76% | Temps: 13.0s
+Epoch  3 | Batch 150/368 | Loss: 2.6139 | Acc: 26.11%
+Epoch  3 | Batch 300/368 | Loss: 2.5547 | Acc: 26.40%
+✅ LSTM Epoch 3 terminée | Loss: 2.6094 | Acc: 26.49% | Temps: 13.0s
+Epoch  4 | Batch 150/368 | Loss: 2.5700 | Acc: 27.32%
+Epoch  4 | Batch 300/368 | Loss: 2.5803 | Acc: 27.49%
+✅ LSTM Epoch 4 terminée | Loss: 2.5705 | Acc: 27.54% | Temps: 12.9s
+Epoch  5 | Batch 150/368 | Loss: 2.5377 | Acc: 28.19%
+Epoch  5 | Batch 300/368 | Loss: 2.5255 | Acc: 28.25%
+✅ LSTM Epoch 5 terminée | Loss: 2.5431 | Acc: 28.30% | Temps: 12.9s
+Epoch  6 | Batch 150/368 | Loss: 2.5330 | Acc: 28.74%
+Epoch  6 | Batch 300/368 | Loss: 2.5432 | Acc: 28.79%
+✅ LSTM Epoch 6 terminée | Loss: 2.5228 | Acc: 28.82% | Temps: 12.9s
+Epoch  7 | Batch 150/368 | Loss: 2.5141 | Acc: 29.14%
+Epoch  7 | Batch 300/368 | Loss: 2.4889 | Acc: 29.19%
+✅ LSTM Epoch 7 terminée | Loss: 2.5067 | Acc: 29.23% | Temps: 12.9s
+Epoch  8 | Batch 150/368 | Loss: 2.4820 | Acc: 29.57%
+Epoch  8 | Batch 300/368 | Loss: 2.5134 | Acc: 29.55%
+✅ LSTM Epoch 8 terminée | Loss: 2.4925 | Acc: 29.58% | Temps: 12.9s
+Epoch  9 | Batch 150/368 | Loss: 2.4889 | Acc: 29.81%
+Epoch  9 | Batch 300/368 | Loss: 2.5016 | Acc: 29.81%
+✅ LSTM Epoch 9 terminée | Loss: 2.4810 | Acc: 29.84% | Temps: 12.9s
+Epoch 10 | Batch 150/368 | Loss: 2.4543 | Acc: 30.16%
+Epoch 10 | Batch 300/368 | Loss: 2.4710 | Acc: 30.13%
+✅ LSTM Epoch 10 terminée | Loss: 2.4704 | Acc: 30.13% | Temps: 13.0s
+Epoch 11 | Batch 150/368 | Loss: 2.4662 | Acc: 30.35%
+Epoch 11 | Batch 300/368 | Loss: 2.4607 | Acc: 30.33%
+✅ LSTM Epoch 11 terminée | Loss: 2.4622 | Acc: 30.33% | Temps: 12.9s
+Epoch 12 | Batch 150/368 | Loss: 2.4372 | Acc: 30.53%
+Epoch 12 | Batch 300/368 | Loss: 2.4486 | Acc: 30.54%
+✅ LSTM Epoch 12 terminée | Loss: 2.4537 | Acc: 30.54% | Temps: 13.0s
+Epoch 13 | Batch 150/368 | Loss: 2.4337 | Acc: 30.68%
+Epoch 13 | Batch 300/368 | Loss: 2.4904 | Acc: 30.71%
+✅ LSTM Epoch 13 terminée | Loss: 2.4465 | Acc: 30.70% | Temps: 13.0s
+Epoch 14 | Batch 150/368 | Loss: 2.4390 | Acc: 30.87%
+Epoch 14 | Batch 300/368 | Loss: 2.4367 | Acc: 30.83%
+✅ LSTM Epoch 14 terminée | Loss: 2.4405 | Acc: 30.84% | Temps: 13.0s
+Epoch 15 | Batch 150/368 | Loss: 2.4288 | Acc: 30.95%
+Epoch 15 | Batch 300/368 | Loss: 2.4612 | Acc: 30.98%
+✅ LSTM Epoch 15 terminée | Loss: 2.4342 | Acc: 30.99% | Temps: 12.9s
+Epoch 16 | Batch 150/368 | Loss: 2.4355 | Acc: 31.12%
+Epoch 16 | Batch 300/368 | Loss: 2.4340 | Acc: 31.10%
+✅ LSTM Epoch 16 terminée | Loss: 2.4296 | Acc: 31.11% | Temps: 13.0s
+Epoch 17 | Batch 150/368 | Loss: 2.3918 | Acc: 31.23%
+Epoch 17 | Batch 300/368 | Loss: 2.4048 | Acc: 31.24%
+✅ LSTM Epoch 17 terminée | Loss: 2.4238 | Acc: 31.22% | Temps: 13.0s
+Epoch 18 | Batch 150/368 | Loss: 2.4186 | Acc: 31.40%
+Epoch 18 | Batch 300/368 | Loss: 2.4309 | Acc: 31.38%
+✅ LSTM Epoch 18 terminée | Loss: 2.4195 | Acc: 31.36% | Temps: 13.0s
+Epoch 19 | Batch 150/368 | Loss: 2.4098 | Acc: 31.43%
+Epoch 19 | Batch 300/368 | Loss: 2.4394 | Acc: 31.46%
+✅ LSTM Epoch 19 terminée | Loss: 2.4153 | Acc: 31.46% | Temps: 12.9s
+Epoch 20 | Batch 150/368 | Loss: 2.4231 | Acc: 31.60%
+Epoch 20 | Batch 300/368 | Loss: 2.4119 | Acc: 31.57%
+✅ LSTM Epoch 20 terminée | Loss: 2.4105 | Acc: 31.55% | Temps: 13.0s
+
+--- Génération avec LSTM ---
+✍️ Génération de 10000 mots de passe (10kkkk_lstm.txt)...
+  Progression: 20%
+  Progression: 40%
+  Progression: 60%
+  Progression: 80%
+  Progression: 100%
+Terminé en 42.94s
+============================================
+  FIN : Mon Mar 30 00:33:26 CEST 2026
+============================================

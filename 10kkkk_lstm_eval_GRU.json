@@ -1,0 +1,41 @@
+{
+  "model": "GRU",
+  "file": "10kkkk_lstm.txt",
+  "base": {
+    "total": 10000,
+    "unique": 9918,
+    "pct_unique": 99.18,
+    "avg_length": 7.49,
+    "pct_digits": 14.72,
+    "pct_letters": 38.85,
+    "pct_mixed": 46.38
+  },
+  "coverage": {
+    "eval_size": 1999,
+    "matches": 13,
+    "coverage_rate": 0.65
+  },
+  "trivial": {
+    "trivial_exact": 7,
+    "trivial_pattern": 21,
+    "total_trivial": 21,
+    "pct_trivial": 0.21
+  },
+  "patterns": {
+    "counts": {
+      "mot_annee": 399,
+      "mot_chiffres": 3950,
+      "chiffres_mot": 196,
+      "majuscule_init": 126,
+      "mot_special": 2,
+      "double_mot": 5784,
+      "leetspeak": 4616
+    },
+    "total_realistic": 15073,
+    "pct_realistic": 150.73
+  },
+  "score": {
+    "total": 96.5,
+    "grade": "Excellent"
+  }
+}

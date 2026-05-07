@@ -1,0 +1,179 @@
+============================================
+  JOB ID     : 20726
+  NOEUD      : achille
+  GPU        : 0
+  DEBUT      : Sat Mar 28 23:20:34 CET 2026
+============================================
+Sat Mar 28 23:20:36 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:D8:00.0 Off |                    0 |
+| N/A   35C    P0               28W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+📂 Chargement des données...
+📊 375853 mots de passe chargés
+
+======================================================================
+🔬 COMPARAISON DES MODÈLES LSTM vs GRU
+======================================================================
+
+🚀 Entraînement du modèle LSTM...
+✓ Vocabulaire: 15 caractères uniques
+Epoch 1/50 - Loss: 2.2299 - Accuracy: 6.89%
+Epoch 2/50 - Loss: 1.9690 - Accuracy: 7.64%
+Epoch 3/50 - Loss: 1.9496 - Accuracy: 7.67%
+Epoch 4/50 - Loss: 1.9427 - Accuracy: 7.71%
+Epoch 5/50 - Loss: 1.9402 - Accuracy: 7.72%
+Epoch 6/50 - Loss: 1.9372 - Accuracy: 7.71%
+Epoch 7/50 - Loss: 1.9352 - Accuracy: 7.78%
+Epoch 8/50 - Loss: 1.9287 - Accuracy: 7.75%
+Epoch 9/50 - Loss: 1.9348 - Accuracy: 7.75%
+Epoch 10/50 - Loss: 1.9348 - Accuracy: 7.75%
+Epoch 11/50 - Loss: 1.9319 - Accuracy: 7.80%
+Epoch 12/50 - Loss: 1.9288 - Accuracy: 7.78%
+Epoch 13/50 - Loss: 1.9273 - Accuracy: 7.79%
+Epoch 14/50 - Loss: 1.9263 - Accuracy: 7.78%
+Epoch 15/50 - Loss: 1.9260 - Accuracy: 7.81%
+Epoch 16/50 - Loss: 1.9243 - Accuracy: 7.85%
+Epoch 17/50 - Loss: 1.9239 - Accuracy: 7.79%
+Epoch 18/50 - Loss: 1.9240 - Accuracy: 7.83%
+Epoch 19/50 - Loss: 1.9223 - Accuracy: 7.80%
+Epoch 20/50 - Loss: 1.9220 - Accuracy: 7.88%
+Epoch 21/50 - Loss: 1.9227 - Accuracy: 7.81%
+Epoch 22/50 - Loss: 1.9219 - Accuracy: 7.86%
+Epoch 23/50 - Loss: 1.9206 - Accuracy: 7.79%
+Epoch 24/50 - Loss: 1.9208 - Accuracy: 7.86%
+Epoch 25/50 - Loss: 1.9204 - Accuracy: 7.82%
+Epoch 26/50 - Loss: 1.9198 - Accuracy: 7.80%
+Epoch 27/50 - Loss: 1.9200 - Accuracy: 7.84%
+Epoch 28/50 - Loss: 1.9186 - Accuracy: 7.94%
+Epoch 29/50 - Loss: 1.9180 - Accuracy: 7.84%
+Epoch 30/50 - Loss: 1.9187 - Accuracy: 7.96%
+Epoch 31/50 - Loss: 1.9171 - Accuracy: 7.88%
+Epoch 32/50 - Loss: 1.9171 - Accuracy: 7.90%
+Epoch 33/50 - Loss: 1.9154 - Accuracy: 7.96%
+Epoch 34/50 - Loss: 1.9169 - Accuracy: 7.94%
+Epoch 35/50 - Loss: 1.9160 - Accuracy: 7.91%
+Epoch 36/50 - Loss: 1.9149 - Accuracy: 8.00%
+Epoch 37/50 - Loss: 1.9119 - Accuracy: 7.95%
+Epoch 38/50 - Loss: 1.9153 - Accuracy: 7.98%
+Epoch 39/50 - Loss: 1.9122 - Accuracy: 7.98%
+Epoch 40/50 - Loss: 1.9122 - Accuracy: 7.98%
+Epoch 41/50 - Loss: 1.9103 - Accuracy: 8.00%
+Epoch 42/50 - Loss: 1.9094 - Accuracy: 8.02%
+Epoch 43/50 - Loss: 1.9093 - Accuracy: 8.03%
+Epoch 44/50 - Loss: 1.9071 - Accuracy: 8.03%
+Epoch 45/50 - Loss: 1.9065 - Accuracy: 8.00%
+Epoch 46/50 - Loss: 1.9035 - Accuracy: 8.04%
+Epoch 47/50 - Loss: 1.9037 - Accuracy: 8.06%
+Epoch 48/50 - Loss: 1.9029 - Accuracy: 8.03%
+Epoch 49/50 - Loss: 1.9004 - Accuracy: 8.09%
+Epoch 50/50 - Loss: 1.8993 - Accuracy: 8.14%
+
+📝 Génération de mots de passe de test...
+
+  ✓ Loss: 1.8993
+  ✓ Accuracy: 8.14%
+  ✓ Temps: 38.13s
+  ✓ Longueur moyenne: 4.47
+  ✓ Unicité: 100.00%
+  ✓ % Chiffres: 100.00%
+  ✓ % Lettres: 0.00%
+  ✓ % Mixte: 0.00%
+  ✓ Exemples: ['5332', '12891', '3642']
+
+🚀 Entraînement du modèle GRU...
+✓ Vocabulaire: 15 caractères uniques
+Epoch 1/50 - Loss: 2.1347 - Accuracy: 7.81%
+Epoch 2/50 - Loss: 1.9633 - Accuracy: 7.56%
+Epoch 3/50 - Loss: 1.9481 - Accuracy: 7.66%
+Epoch 4/50 - Loss: 1.9424 - Accuracy: 7.70%
+Epoch 5/50 - Loss: 1.9403 - Accuracy: 7.72%
+Epoch 6/50 - Loss: 1.9362 - Accuracy: 7.71%
+Epoch 7/50 - Loss: 1.9345 - Accuracy: 7.70%
+Epoch 8/50 - Loss: 1.9319 - Accuracy: 7.76%
+Epoch 9/50 - Loss: 1.9329 - Accuracy: 7.79%
+Epoch 10/50 - Loss: 1.9311 - Accuracy: 7.75%
+Epoch 11/50 - Loss: 1.9298 - Accuracy: 7.80%
+Epoch 12/50 - Loss: 1.9285 - Accuracy: 7.80%
+Epoch 13/50 - Loss: 1.9259 - Accuracy: 7.84%
+Epoch 14/50 - Loss: 1.9260 - Accuracy: 7.85%
+Epoch 15/50 - Loss: 1.9240 - Accuracy: 7.85%
+Epoch 16/50 - Loss: 1.9268 - Accuracy: 7.85%
+Epoch 17/50 - Loss: 1.9242 - Accuracy: 7.89%
+Epoch 18/50 - Loss: 1.9223 - Accuracy: 7.84%
+Epoch 19/50 - Loss: 1.9240 - Accuracy: 7.84%
+Epoch 20/50 - Loss: 1.9212 - Accuracy: 7.83%
+Epoch 21/50 - Loss: 1.9213 - Accuracy: 7.90%
+Epoch 22/50 - Loss: 1.9223 - Accuracy: 7.84%
+Epoch 23/50 - Loss: 1.9207 - Accuracy: 7.89%
+Epoch 24/50 - Loss: 1.9219 - Accuracy: 7.90%
+Epoch 25/50 - Loss: 1.9189 - Accuracy: 7.88%
+Epoch 26/50 - Loss: 1.9186 - Accuracy: 7.96%
+Epoch 27/50 - Loss: 1.9174 - Accuracy: 7.91%
+Epoch 28/50 - Loss: 1.9195 - Accuracy: 7.91%
+Epoch 29/50 - Loss: 1.9164 - Accuracy: 7.93%
+Epoch 30/50 - Loss: 1.9166 - Accuracy: 7.93%
+Epoch 31/50 - Loss: 1.9139 - Accuracy: 7.99%
+Epoch 32/50 - Loss: 1.9133 - Accuracy: 7.98%
+Epoch 33/50 - Loss: 1.9149 - Accuracy: 7.97%
+Epoch 34/50 - Loss: 1.9123 - Accuracy: 8.02%
+Epoch 35/50 - Loss: 1.9096 - Accuracy: 8.03%
+Epoch 36/50 - Loss: 1.9076 - Accuracy: 8.07%
+Epoch 37/50 - Loss: 1.9122 - Accuracy: 8.03%
+Epoch 38/50 - Loss: 1.9092 - Accuracy: 8.05%
+Epoch 39/50 - Loss: 1.9049 - Accuracy: 8.11%
+Epoch 40/50 - Loss: 1.9040 - Accuracy: 8.10%
+Epoch 41/50 - Loss: 1.9007 - Accuracy: 8.23%
+Epoch 42/50 - Loss: 1.9005 - Accuracy: 8.52%
+Epoch 43/50 - Loss: 1.8997 - Accuracy: 8.58%
+Epoch 44/50 - Loss: 1.8946 - Accuracy: 8.66%
+Epoch 45/50 - Loss: 1.8924 - Accuracy: 8.62%
+Epoch 46/50 - Loss: 1.8881 - Accuracy: 8.57%
+Epoch 47/50 - Loss: 1.8864 - Accuracy: 8.82%
+Epoch 48/50 - Loss: 1.8830 - Accuracy: 9.00%
+Epoch 49/50 - Loss: 1.8774 - Accuracy: 9.04%
+Epoch 50/50 - Loss: 1.8793 - Accuracy: 8.97%
+
+📝 Génération de mots de passe de test...
+
+  ✓ Loss: 1.8793
+  ✓ Accuracy: 8.97%
+  ✓ Temps: 28.47s
+  ✓ Longueur moyenne: 4.46
+  ✓ Unicité: 100.00%
+  ✓ % Chiffres: 99.00%
+  ✓ % Lettres: 0.00%
+  ✓ % Mixte: 1.00%
+  ✓ Exemples: ['22462', '12801', '41331']
+
+======================================================================
+📊 TABLEAU COMPARATIF FINAL
+======================================================================
+Modèle     Loss         Accuracy     Temps      Unique     Mixte      Score     
+----------------------------------------------------------------------
+LSTM       1.8993       8.14       % 38.13     s 100.00%    0.00      % 20.00     
+GRU        1.8793       8.97       % 28.47     s 100.00%    1.00      % 20.80     
+======================================================================
+
+🏆 MEILLEUR MODÈLE: GRU
+   Score de qualité: 20.80
+   Accuracy: 8.97%
+   % Mots mixtes: 1.00%
+============================================
+  FIN : Sat Mar 28 23:21:54 CET 2026
+============================================

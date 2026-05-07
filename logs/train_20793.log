@@ -1,0 +1,104 @@
+============================================
+  JOB ID     : 20793
+  NOEUD      : achille
+  GPU        : 0
+  DEBUT      : Sat Apr  4 00:42:01 CEST 2026
+============================================
+Sat Apr  4 00:42:03 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:3B:00.0 Off |                    0 |
+| N/A   30C    P0               27W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+📥 Chargement et nettoyage des données...
+✅ 374865 mots de passe nettoyés.
+🔤 Taille du vocabulaire: 92
+
+========================================
+
+🚀 Début entraînement: GRU
+Epoch 01/30 | Train Loss: 2.7999 Acc: 0.1909 | Val Loss: 2.6427 Acc: 0.2267
+Epoch 02/30 | Train Loss: 2.6829 Acc: 0.2178 | Val Loss: 2.6000 Acc: 0.2395
+Epoch 03/30 | Train Loss: 2.6574 Acc: 0.2250 | Val Loss: 2.5813 Acc: 0.2443
+Epoch 04/30 | Train Loss: 2.6431 Acc: 0.2292 | Val Loss: 2.5700 Acc: 0.2483
+Epoch 05/30 | Train Loss: 2.6337 Acc: 0.2318 | Val Loss: 2.5613 Acc: 0.2507
+Epoch 06/30 | Train Loss: 2.6267 Acc: 0.2341 | Val Loss: 2.5543 Acc: 0.2521
+Epoch 07/30 | Train Loss: 2.6212 Acc: 0.2357 | Val Loss: 2.5488 Acc: 0.2541
+Epoch 08/30 | Train Loss: 2.6168 Acc: 0.2371 | Val Loss: 2.5452 Acc: 0.2551
+Epoch 09/30 | Train Loss: 2.6138 Acc: 0.2379 | Val Loss: 2.5428 Acc: 0.2544
+Epoch 10/30 | Train Loss: 2.6104 Acc: 0.2389 | Val Loss: 2.5391 Acc: 0.2568
+Epoch 11/30 | Train Loss: 2.6084 Acc: 0.2392 | Val Loss: 2.5359 Acc: 0.2576
+Epoch 12/30 | Train Loss: 2.6057 Acc: 0.2402 | Val Loss: 2.5355 Acc: 0.2579
+Epoch 13/30 | Train Loss: 2.6040 Acc: 0.2408 | Val Loss: 2.5328 Acc: 0.2585
+Epoch 14/30 | Train Loss: 2.6017 Acc: 0.2413 | Val Loss: 2.5292 Acc: 0.2599
+Epoch 15/30 | Train Loss: 2.6005 Acc: 0.2417 | Val Loss: 2.5283 Acc: 0.2597
+Epoch 16/30 | Train Loss: 2.5992 Acc: 0.2427 | Val Loss: 2.5280 Acc: 0.2585
+Epoch 17/30 | Train Loss: 2.5980 Acc: 0.2427 | Val Loss: 2.5268 Acc: 0.2598
+Epoch 18/30 | Train Loss: 2.5964 Acc: 0.2432 | Val Loss: 2.5244 Acc: 0.2608
+Epoch 19/30 | Train Loss: 2.5955 Acc: 0.2433 | Val Loss: 2.5231 Acc: 0.2614
+Epoch 20/30 | Train Loss: 2.5942 Acc: 0.2437 | Val Loss: 2.5223 Acc: 0.2616
+Epoch 21/30 | Train Loss: 2.5932 Acc: 0.2440 | Val Loss: 2.5220 Acc: 0.2623
+Epoch 22/30 | Train Loss: 2.5922 Acc: 0.2441 | Val Loss: 2.5218 Acc: 0.2619
+Epoch 23/30 | Train Loss: 2.5911 Acc: 0.2445 | Val Loss: 2.5206 Acc: 0.2618
+Epoch 24/30 | Train Loss: 2.5905 Acc: 0.2449 | Val Loss: 2.5190 Acc: 0.2630
+Epoch 25/30 | Train Loss: 2.5895 Acc: 0.2450 | Val Loss: 2.5196 Acc: 0.2623
+Epoch 26/30 | Train Loss: 2.5889 Acc: 0.2455 | Val Loss: 2.5192 Acc: 0.2626
+Epoch 27/30 | Train Loss: 2.5886 Acc: 0.2455 | Val Loss: 2.5182 Acc: 0.2628
+Epoch 28/30 | Train Loss: 2.5876 Acc: 0.2459 | Val Loss: 2.5165 Acc: 0.2627
+Epoch 29/30 | Train Loss: 2.5868 Acc: 0.2458 | Val Loss: 2.5156 Acc: 0.2633
+Epoch 30/30 | Train Loss: 2.5865 Acc: 0.2463 | Val Loss: 2.5153 Acc: 0.2638
+
+========================================
+
+🚀 Début entraînement: LSTM
+Epoch 01/30 | Train Loss: 2.8426 Acc: 0.1787 | Val Loss: 2.6820 Acc: 0.2153
+Epoch 02/30 | Train Loss: 2.7105 Acc: 0.2081 | Val Loss: 2.6340 Acc: 0.2288
+Epoch 03/30 | Train Loss: 2.6806 Acc: 0.2166 | Val Loss: 2.6083 Acc: 0.2335
+Epoch 04/30 | Train Loss: 2.6629 Acc: 0.2212 | Val Loss: 2.5933 Acc: 0.2388
+Epoch 05/30 | Train Loss: 2.6517 Acc: 0.2250 | Val Loss: 2.5828 Acc: 0.2427
+Epoch 06/30 | Train Loss: 2.6430 Acc: 0.2278 | Val Loss: 2.5747 Acc: 0.2463
+Epoch 07/30 | Train Loss: 2.6364 Acc: 0.2291 | Val Loss: 2.5671 Acc: 0.2466
+Epoch 08/30 | Train Loss: 2.6312 Acc: 0.2311 | Val Loss: 2.5631 Acc: 0.2473
+Epoch 09/30 | Train Loss: 2.6272 Acc: 0.2324 | Val Loss: 2.5562 Acc: 0.2509
+Epoch 10/30 | Train Loss: 2.6235 Acc: 0.2333 | Val Loss: 2.5549 Acc: 0.2517
+Epoch 11/30 | Train Loss: 2.6210 Acc: 0.2343 | Val Loss: 2.5519 Acc: 0.2517
+Epoch 12/30 | Train Loss: 2.6182 Acc: 0.2354 | Val Loss: 2.5487 Acc: 0.2533
+Epoch 13/30 | Train Loss: 2.6159 Acc: 0.2357 | Val Loss: 2.5458 Acc: 0.2538
+Epoch 14/30 | Train Loss: 2.6139 Acc: 0.2364 | Val Loss: 2.5469 Acc: 0.2531
+Epoch 15/30 | Train Loss: 2.6120 Acc: 0.2366 | Val Loss: 2.5431 Acc: 0.2540
+Epoch 16/30 | Train Loss: 2.6108 Acc: 0.2377 | Val Loss: 2.5415 Acc: 0.2549
+Epoch 17/30 | Train Loss: 2.6089 Acc: 0.2383 | Val Loss: 2.5413 Acc: 0.2549
+Epoch 18/30 | Train Loss: 2.6078 Acc: 0.2384 | Val Loss: 2.5380 Acc: 0.2562
+Epoch 19/30 | Train Loss: 2.6065 Acc: 0.2390 | Val Loss: 2.5393 Acc: 0.2562
+Epoch 20/30 | Train Loss: 2.6058 Acc: 0.2390 | Val Loss: 2.5366 Acc: 0.2570
+Epoch 21/30 | Train Loss: 2.6041 Acc: 0.2396 | Val Loss: 2.5360 Acc: 0.2568
+Epoch 22/30 | Train Loss: 2.6037 Acc: 0.2396 | Val Loss: 2.5355 Acc: 0.2565
+Epoch 23/30 | Train Loss: 2.6021 Acc: 0.2404 | Val Loss: 2.5327 Acc: 0.2584
+Epoch 24/30 | Train Loss: 2.6016 Acc: 0.2406 | Val Loss: 2.5329 Acc: 0.2570
+Epoch 25/30 | Train Loss: 2.6010 Acc: 0.2405 | Val Loss: 2.5316 Acc: 0.2571
+Epoch 26/30 | Train Loss: 2.6004 Acc: 0.2408 | Val Loss: 2.5301 Acc: 0.2583
+Epoch 27/30 | Train Loss: 2.5997 Acc: 0.2410 | Val Loss: 2.5289 Acc: 0.2588
+Epoch 28/30 | Train Loss: 2.5987 Acc: 0.2413 | Val Loss: 2.5322 Acc: 0.2571
+Epoch 29/30 | Train Loss: 2.5980 Acc: 0.2418 | Val Loss: 2.5278 Acc: 0.2601
+Epoch 30/30 | Train Loss: 2.5974 Acc: 0.2416 | Val Loss: 2.5274 Acc: 0.2581
+
+🎉 Entraînement terminé. Modèles sauvegardés (`gru_best.pth`, `lstm_best.pth`).
+📈 Courbe : `gru_lstm_comparison.png`
+📄 Métriques : `training_metrics.csv`
+============================================
+  FIN : Sat Apr  4 00:54:44 CEST 2026
+============================================

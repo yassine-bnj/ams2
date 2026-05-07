@@ -1,0 +1,36 @@
+{
+  "length_stats": {
+    "min_length": 1,
+    "max_length": 110,
+    "mean_length": 7.619202756634873,
+    "median_length": 8.0,
+    "std_length": 1.8351393800034617
+  },
+  "character_types": {
+    "letters_only": 131491,
+    "digits_only": 46298,
+    "special_only": 12,
+    "letters_digits": 196276,
+    "letters_special": 1148,
+    "digits_special": 78,
+    "all_types": 2549
+  },
+  "redundancy_stats": {
+    "unique_train": 375819,
+    "unique_eval": 1999,
+    "unique_all": 377818,
+    "redundancy_train": 34,
+    "redundancy_eval": 0,
+    "redundancy_all": 34,
+    "overlap_train_eval": 0
+  },
+  "patterns": {
+    "starts_with_digit": 69711,
+    "ends_with_digit": 207639,
+    "starts_with_letter": 307977,
+    "ends_with_letter": 167705,
+    "contains_year": 20835,
+    "contains_sequence": 9116
+  },
+  "vocab_size": 94
+}

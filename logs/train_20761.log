@@ -1,0 +1,171 @@
+============================================
+  JOB ID     : 20761
+  NOEUD      : heracles
+  GPU        : 0
+  DEBUT      : Sun Mar 29 23:22:30 CEST 2026
+============================================
+Sun Mar 29 23:22:32 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:3B:00.0 Off |                    0 |
+| N/A   34C    P0               28W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+
+🚀 Démarrage Entraînement GRU
+Détails : 375,853 mots de passe | 735 batches par époque
+  Epoch  1 | Prog:  13.6% | Batch  100/735 | Loss: 2.8370
+  Epoch  1 | Prog:  27.2% | Batch  200/735 | Loss: 2.7466
+  Epoch  1 | Prog:  40.8% | Batch  300/735 | Loss: 2.7200
+  Epoch  1 | Prog:  54.4% | Batch  400/735 | Loss: 2.6872
+  Epoch  1 | Prog:  68.0% | Batch  500/735 | Loss: 2.6310
+  Epoch  1 | Prog:  81.6% | Batch  600/735 | Loss: 2.6188
+  Epoch  1 | Prog:  95.2% | Batch  700/735 | Loss: 2.6034
+  Epoch  1 | Prog: 100.0% | Batch  735/735 | Loss: 2.6881
+✅ FIN EPOCH 1 | Loss Moyenne: 2.7531 | Temps: 13.6s
+
+  Epoch  2 | Prog:  13.6% | Batch  100/735 | Loss: 2.6520
+  Epoch  2 | Prog:  27.2% | Batch  200/735 | Loss: 2.5919
+  Epoch  2 | Prog:  40.8% | Batch  300/735 | Loss: 2.5651
+  Epoch  2 | Prog:  54.4% | Batch  400/735 | Loss: 2.5936
+  Epoch  2 | Prog:  68.0% | Batch  500/735 | Loss: 2.5825
+  Epoch  2 | Prog:  81.6% | Batch  600/735 | Loss: 2.5800
+  Epoch  2 | Prog:  95.2% | Batch  700/735 | Loss: 2.5705
+  Epoch  2 | Prog: 100.0% | Batch  735/735 | Loss: 2.5023
+✅ FIN EPOCH 2 | Loss Moyenne: 2.5890 | Temps: 12.7s
+
+  Epoch  3 | Prog:  13.6% | Batch  100/735 | Loss: 2.5405
+  Epoch  3 | Prog:  27.2% | Batch  200/735 | Loss: 2.5208
+  Epoch  3 | Prog:  40.8% | Batch  300/735 | Loss: 2.5409
+  Epoch  3 | Prog:  54.4% | Batch  400/735 | Loss: 2.5368
+  Epoch  3 | Prog:  68.0% | Batch  500/735 | Loss: 2.5490
+  Epoch  3 | Prog:  81.6% | Batch  600/735 | Loss: 2.5733
+  Epoch  3 | Prog:  95.2% | Batch  700/735 | Loss: 2.5438
+  Epoch  3 | Prog: 100.0% | Batch  735/735 | Loss: 2.5409
+✅ FIN EPOCH 3 | Loss Moyenne: 2.5454 | Temps: 12.7s
+
+  Epoch  4 | Prog:  13.6% | Batch  100/735 | Loss: 2.5046
+  Epoch  4 | Prog:  27.2% | Batch  200/735 | Loss: 2.5234
+  Epoch  4 | Prog:  40.8% | Batch  300/735 | Loss: 2.5503
+  Epoch  4 | Prog:  54.4% | Batch  400/735 | Loss: 2.5354
+  Epoch  4 | Prog:  68.0% | Batch  500/735 | Loss: 2.4996
+  Epoch  4 | Prog:  81.6% | Batch  600/735 | Loss: 2.5242
+  Epoch  4 | Prog:  95.2% | Batch  700/735 | Loss: 2.4852
+  Epoch  4 | Prog: 100.0% | Batch  735/735 | Loss: 2.4587
+✅ FIN EPOCH 4 | Loss Moyenne: 2.5206 | Temps: 12.8s
+
+  Epoch  5 | Prog:  13.6% | Batch  100/735 | Loss: 2.5121
+  Epoch  5 | Prog:  27.2% | Batch  200/735 | Loss: 2.4709
+  Epoch  5 | Prog:  40.8% | Batch  300/735 | Loss: 2.5030
+  Epoch  5 | Prog:  54.4% | Batch  400/735 | Loss: 2.5193
+  Epoch  5 | Prog:  68.0% | Batch  500/735 | Loss: 2.4988
+  Epoch  5 | Prog:  81.6% | Batch  600/735 | Loss: 2.5135
+  Epoch  5 | Prog:  95.2% | Batch  700/735 | Loss: 2.5037
+  Epoch  5 | Prog: 100.0% | Batch  735/735 | Loss: 2.3879
+✅ FIN EPOCH 5 | Loss Moyenne: 2.5041 | Temps: 12.7s
+
+  Epoch  6 | Prog:  13.6% | Batch  100/735 | Loss: 2.4953
+  Epoch  6 | Prog:  27.2% | Batch  200/735 | Loss: 2.4767
+  Epoch  6 | Prog:  40.8% | Batch  300/735 | Loss: 2.5029
+  Epoch  6 | Prog:  54.4% | Batch  400/735 | Loss: 2.4851
+  Epoch  6 | Prog:  68.0% | Batch  500/735 | Loss: 2.4664
+  Epoch  6 | Prog:  81.6% | Batch  600/735 | Loss: 2.4981
+  Epoch  6 | Prog:  95.2% | Batch  700/735 | Loss: 2.4721
+  Epoch  6 | Prog: 100.0% | Batch  735/735 | Loss: 2.4718
+✅ FIN EPOCH 6 | Loss Moyenne: 2.4924 | Temps: 12.7s
+
+  Epoch  7 | Prog:  13.6% | Batch  100/735 | Loss: 2.5200
+  Epoch  7 | Prog:  27.2% | Batch  200/735 | Loss: 2.4938
+  Epoch  7 | Prog:  40.8% | Batch  300/735 | Loss: 2.4860
+  Epoch  7 | Prog:  54.4% | Batch  400/735 | Loss: 2.4917
+  Epoch  7 | Prog:  68.0% | Batch  500/735 | Loss: 2.4430
+  Epoch  7 | Prog:  81.6% | Batch  600/735 | Loss: 2.4636
+  Epoch  7 | Prog:  95.2% | Batch  700/735 | Loss: 2.5016
+  Epoch  7 | Prog: 100.0% | Batch  735/735 | Loss: 2.5317
+✅ FIN EPOCH 7 | Loss Moyenne: 2.4832 | Temps: 12.6s
+
+  Epoch  8 | Prog:  13.6% | Batch  100/735 | Loss: 2.4525
+  Epoch  8 | Prog:  27.2% | Batch  200/735 | Loss: 2.4763
+  Epoch  8 | Prog:  40.8% | Batch  300/735 | Loss: 2.4808
+  Epoch  8 | Prog:  54.4% | Batch  400/735 | Loss: 2.4710
+  Epoch  8 | Prog:  68.0% | Batch  500/735 | Loss: 2.4670
+  Epoch  8 | Prog:  81.6% | Batch  600/735 | Loss: 2.4965
+  Epoch  8 | Prog:  95.2% | Batch  700/735 | Loss: 2.4580
+  Epoch  8 | Prog: 100.0% | Batch  735/735 | Loss: 2.4552
+✅ FIN EPOCH 8 | Loss Moyenne: 2.4750 | Temps: 12.6s
+
+  Epoch  9 | Prog:  13.6% | Batch  100/735 | Loss: 2.4519
+  Epoch  9 | Prog:  27.2% | Batch  200/735 | Loss: 2.4909
+  Epoch  9 | Prog:  40.8% | Batch  300/735 | Loss: 2.4624
+  Epoch  9 | Prog:  54.4% | Batch  400/735 | Loss: 2.4437
+  Epoch  9 | Prog:  68.0% | Batch  500/735 | Loss: 2.4349
+  Epoch  9 | Prog:  81.6% | Batch  600/735 | Loss: 2.5001
+  Epoch  9 | Prog:  95.2% | Batch  700/735 | Loss: 2.4892
+  Epoch  9 | Prog: 100.0% | Batch  735/735 | Loss: 2.3839
+✅ FIN EPOCH 9 | Loss Moyenne: 2.4690 | Temps: 12.8s
+
+  Epoch 10 | Prog:  13.6% | Batch  100/735 | Loss: 2.4264
+  Epoch 10 | Prog:  27.2% | Batch  200/735 | Loss: 2.4405
+  Epoch 10 | Prog:  40.8% | Batch  300/735 | Loss: 2.4752
+  Epoch 10 | Prog:  54.4% | Batch  400/735 | Loss: 2.4600
+  Epoch 10 | Prog:  68.0% | Batch  500/735 | Loss: 2.4872
+  Epoch 10 | Prog:  81.6% | Batch  600/735 | Loss: 2.5070
+  Epoch 10 | Prog:  95.2% | Batch  700/735 | Loss: 2.4748
+  Epoch 10 | Prog: 100.0% | Batch  735/735 | Loss: 2.5681
+✅ FIN EPOCH 10 | Loss Moyenne: 2.4640 | Temps: 12.6s
+
+✍️ Génération de 10,000 mots de passe dans 10k.txt...
+  Génération :  10% complété... (1000/10000) | Temps écoulé: 3.9s
+  Génération :  20% complété... (2000/10000) | Temps écoulé: 7.7s
+  Génération :  30% complété... (3000/10000) | Temps écoulé: 11.6s
+  Génération :  40% complété... (4000/10000) | Temps écoulé: 15.4s
+  Génération :  50% complété... (5000/10000) | Temps écoulé: 19.3s
+  Génération :  60% complété... (6000/10000) | Temps écoulé: 23.2s
+  Génération :  70% complété... (7000/10000) | Temps écoulé: 27.0s
+  Génération :  80% complété... (8000/10000) | Temps écoulé: 30.9s
+  Génération :  90% complété... (9000/10000) | Temps écoulé: 34.7s
+  Génération : 100% complété... (10000/10000) | Temps écoulé: 38.6s
+✨ Fichier 10k.txt terminé en 38.6s
+
+✍️ Génération de 100,000 mots de passe dans 100k.txt...
+  Génération :  10% complété... (10000/100000) | Temps écoulé: 38.4s
+  Génération :  20% complété... (20000/100000) | Temps écoulé: 76.7s
+  Génération :  30% complété... (30000/100000) | Temps écoulé: 115.2s
+  Génération :  40% complété... (40000/100000) | Temps écoulé: 153.4s
+  Génération :  50% complété... (50000/100000) | Temps écoulé: 191.7s
+  Génération :  60% complété... (60000/100000) | Temps écoulé: 230.0s
+  Génération :  70% complété... (70000/100000) | Temps écoulé: 268.1s
+  Génération :  80% complété... (80000/100000) | Temps écoulé: 306.6s
+  Génération :  90% complété... (90000/100000) | Temps écoulé: 344.9s
+  Génération : 100% complété... (100000/100000) | Temps écoulé: 383.2s
+✨ Fichier 100k.txt terminé en 383.2s
+
+✍️ Génération de 1,000,000 mots de passe dans 1M.txt...
+  Génération :  10% complété... (100000/1000000) | Temps écoulé: 382.5s
+  Génération :  20% complété... (200000/1000000) | Temps écoulé: 764.1s
+  Génération :  30% complété... (300000/1000000) | Temps écoulé: 1146.1s
+  Génération :  40% complété... (400000/1000000) | Temps écoulé: 1528.0s
+  Génération :  50% complété... (500000/1000000) | Temps écoulé: 1910.5s
+  Génération :  60% complété... (600000/1000000) | Temps écoulé: 2293.5s
+  Génération :  70% complété... (700000/1000000) | Temps écoulé: 2676.5s
+  Génération :  80% complété... (800000/1000000) | Temps écoulé: 3058.8s
+  Génération :  90% complété... (900000/1000000) | Temps écoulé: 3441.8s
+  Génération : 100% complété... (1000000/1000000) | Temps écoulé: 3824.7s
+✨ Fichier 1M.txt terminé en 3824.9s
+
+============================================
+  FIN : Mon Mar 30 00:35:44 CEST 2026
+============================================

@@ -1,0 +1,4 @@
+Modèle,Val Loss,Top-1 Accuracy,Top-3 Accuracy,Top-5 Accuracy
+GRU,3.4645,0.1719,0.3332,0.4403
+LSTM,3.4691,0.1667,0.3330,0.4381
+Transformer,3.6603,0.1479,0.3099,0.4160

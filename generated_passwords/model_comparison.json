@@ -1,0 +1,36 @@
+[
+  {
+    "model": "LSTM",
+    "final_loss": 2.407091328128282,
+    "final_accuracy": 31.650877773276694,
+    "training_time": 4384.848840236664,
+    "pct_digits": 9.0,
+    "pct_letters": 27.0,
+    "pct_mixed": 64.0,
+    "quality_score": 52.0,
+    "samples": [
+      "5t@2Ne22s43",
+      "tdv2cudowit3",
+      "ih2fl",
+      "VGr9bs05G9pPrbMKFS$",
+      "lemitgirl"
+    ]
+  },
+  {
+    "model": "GRU",
+    "final_loss": 2.7599386031735915,
+    "final_accuracy": 22.471361338333253,
+    "training_time": 3467.110604286194,
+    "pct_digits": 3.0,
+    "pct_letters": 18.0,
+    "pct_mixed": 79.0,
+    "quality_score": 59.5,
+    "samples": [
+      "oterebd4mr",
+      "110nt8tqUc",
+      "nygvf9cs",
+      "noaji",
+      "fltNL0w"
+    ]
+  }
+]

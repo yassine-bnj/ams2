@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-05-07",
+  "based_on": {
+    "logs": [
+      "final/logs/train_20792.log",
+      "final/logs/train_20793.log",
+      "final/logs/train_20795.log",
+      "final/logs/train_20798.log"
+    ],
+    "notes": "Valeurs extraites depuis les sorties présentes dans les logs (val loss / acc / top-k au moment des sauvegardes finales quand visibles)."
+  },
+  "runs": [
+    {
+      "run_id": "train_20792",
+      "job_id": 20792,
+      "start": "2026-04-03 23:58:01 CEST",
+      "end": "2026-04-04 00:10:47 CEST",
+      "node": "achille",
+      "gpu": 0,
+      "artifacts": {
+        "saved_models": [
+          "gru_best.pth",
+          "lstm_best.pth"
+        ],
+        "plots": [
+          "gru_lstm_comparison.png"
+        ],
+        "csv": [
+          "training_metrics.csv"
+        ]
+      },
+      "metrics_summary": {
+        "gru": {
+          "final_val_loss": 5.9539,
+          "final_val_acc": 0.0415
+        },
+        "lstm": {
+          "final_val_loss": 5.8847,
+          "final_val_acc": 0.0409
+        }
+      },
+      "log_path": "final/logs/train_20792.log"
+    },
+    {
+      "run_id": "train_20793",
+      "job_id": 20793,
+      "start": "2026-04-04 00:42:01 CEST",
+      "end": "2026-04-04 00:54:44 CEST",
+      "node": "achille",
+      "gpu": 0,
+      "artifacts": {
+        "saved_models": [
+          "gru_best.pth",
+          "lstm_best.pth"
+        ],
+        "plots": [
+          "gru_lstm_comparison.png"
+        ],
+        "csv": [
+          "training_metrics.csv"
+        ]
+      },
+      "metrics_summary": {
+        "gru": {
+          "final_val_loss": 2.5153,
+          "final_val_acc": 0.2638,
+          "final_top3": 0.4988
+        },
+        "lstm": {
+          "final_val_loss": 2.5274,
+          "final_val_acc": 0.2581,
+          "final_top3": 0.4952
+        }
+      },
+      "log_path": "final/logs/train_20793.log"
+    },
+    {
+      "run_id": "train_20795",
+      "job_id": 20795,
+      "start": "2026-04-04 01:58:31 CEST",
+      "end": "2026-04-04 02:04:46 CEST",
+      "node": "achille",
+      "gpu": 0,
+      "artifacts": {
+        "saved_models": [
+          "transformer_best.pth"
+        ],
+        "csv": [
+          "transformer_metrics.csv"
+        ]
+      },
+      "metrics_summary": {
+        "transformer": {
+          "final_val_loss": 2.6421,
+          "final_val_acc": 0.2263
+        }
+      },
+      "log_path": "final/logs/train_20795.log"
+    },
+    {
+      "run_id": "train_20798",
+      "job_id": 20798,
+      "start": "2026-04-04 07:04:39 CEST",
+      "end": "2026-04-04 07:04:59 CEST",
+      "node": "achille",
+      "gpu": 0,
+      "artifacts": {
+        "exported_csv": [
+          "final_metrics.csv"
+        ]
+      },
+      "metrics_summary": {
+        "eval_set": "eval.txt",
+        "gru_best_eval": {
+          "loss": 3.4645,
+          "top1": 0.1719,
+          "top3": 0.3332,
+          "top5": 0.4403
+        },
+        "lstm_best_eval": {
+          "loss": 3.4691,
+          "top1": 0.1667,
+          "top3": 0.3330,
+          "top5": 0.4381
+        },
+        "transformer_best_eval": {
+          "loss": 3.6603,
+          "top1": 0.1479,
+          "top3": 0.3099,
+          "top5": 0.4160
+        }
+      },
+      "log_path": "final/logs/train_20798.log",
+      "weights_linked": {
+        "gru": "final/gru_best.pth",
+        "lstm": "final/lstm_best.pth",
+        "transformer": "final/transformer_best.pth"
+      }
+    }
+  ],
+  "weights_index": {
+    "final/gru_best.pth": {
+      "linked_runs": [
+        "train_20792",
+        "train_20793",
+        "train_20798"
+      ],
+      "best_eval_top1": 0.1719,
+      "top3": 0.3332,
+      "top5": 0.4403
+    },
+    "final/lstm_best.pth": {
+      "linked_runs": [
+        "train_20792",
+        "train_20793",
+        "train_20798"
+      ],
+      "best_eval_top1": 0.1667,
+      "top3": 0.3330,
+      "top5": 0.4381
+    },
+    "final/transformer_best.pth": {
+      "linked_runs": [
+        "train_20795",
+        "train_20798"
+      ],
+      "best_eval_top1": 0.1479,
+      "top3": 0.3099,
+      "top5": 0.4160
+    }
+  }
+}
+

@@ -1,0 +1,141 @@
+============================================
+  JOB ID     : 20767
+  NOEUD      : heracles
+  GPU        : 0
+  DEBUT      : Mon Mar 30 00:58:28 CEST 2026
+============================================
+Mon Mar 30 00:58:29 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:AF:00.0 Off |                    0 |
+| N/A   36C    P0               27W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+--- DEVICE: cuda ---
+
+--- Entraînement GRU (Layers: 3, Hidden: 256) ---
+Epoch  1/50 | Loss: 2.7195 | Acc: 24.00% | 23.8s
+Epoch  2/50 | Loss: 2.5757 | Acc: 27.38% | 22.7s
+Epoch  3/50 | Loss: 2.5404 | Acc: 28.36% | 22.6s
+Epoch  4/50 | Loss: 2.5211 | Acc: 28.84% | 22.7s
+Epoch  5/50 | Loss: 2.5090 | Acc: 29.15% | 22.6s
+Epoch  6/50 | Loss: 2.5001 | Acc: 29.37% | 22.6s
+Epoch  7/50 | Loss: 2.4932 | Acc: 29.54% | 22.5s
+Epoch  8/50 | Loss: 2.4881 | Acc: 29.66% | 23.0s
+Epoch  9/50 | Loss: 2.4838 | Acc: 29.79% | 25.2s
+Epoch 10/50 | Loss: 2.4807 | Acc: 29.84% | 25.2s
+Epoch 11/50 | Loss: 2.4776 | Acc: 29.93% | 23.0s
+Epoch 12/50 | Loss: 2.4757 | Acc: 29.98% | 22.7s
+Epoch 13/50 | Loss: 2.4737 | Acc: 30.01% | 22.7s
+Epoch 14/50 | Loss: 2.4721 | Acc: 30.06% | 22.6s
+Epoch 15/50 | Loss: 2.4705 | Acc: 30.08% | 22.7s
+Epoch 16/50 | Loss: 2.4696 | Acc: 30.11% | 22.8s
+Epoch 17/50 | Loss: 2.4688 | Acc: 30.13% | 22.7s
+Epoch 18/50 | Loss: 2.4677 | Acc: 30.17% | 22.8s
+Epoch 19/50 | Loss: 2.4669 | Acc: 30.15% | 22.7s
+Epoch 20/50 | Loss: 2.4667 | Acc: 30.18% | 22.6s
+Epoch 21/50 | Loss: 2.4662 | Acc: 30.17% | 22.7s
+Epoch 22/50 | Loss: 2.4658 | Acc: 30.20% | 22.7s
+Epoch 23/50 | Loss: 2.4653 | Acc: 30.20% | 22.7s
+Epoch 24/50 | Loss: 2.4653 | Acc: 30.19% | 22.7s
+Epoch 25/50 | Loss: 2.4652 | Acc: 30.21% | 22.7s
+Epoch 26/50 | Loss: 2.4653 | Acc: 30.20% | 22.7s
+Epoch 27/50 | Loss: 2.4650 | Acc: 30.21% | 22.8s
+Epoch 28/50 | Loss: 2.4648 | Acc: 30.23% | 22.6s
+Epoch 29/50 | Loss: 2.4651 | Acc: 30.21% | 22.7s
+Epoch 30/50 | Loss: 2.4655 | Acc: 30.21% | 22.7s
+Epoch 31/50 | Loss: 2.4657 | Acc: 30.18% | 22.7s
+Epoch 32/50 | Loss: 2.4653 | Acc: 30.20% | 22.7s
+Epoch 33/50 | Loss: 2.4662 | Acc: 30.16% | 22.7s
+Epoch 34/50 | Loss: 2.4664 | Acc: 30.16% | 22.7s
+Epoch 35/50 | Loss: 2.4666 | Acc: 30.16% | 22.7s
+Epoch 36/50 | Loss: 2.4668 | Acc: 30.16% | 22.6s
+Epoch 37/50 | Loss: 2.4679 | Acc: 30.15% | 22.6s
+Epoch 38/50 | Loss: 2.4682 | Acc: 30.13% | 22.8s
+Epoch 39/50 | Loss: 2.4679 | Acc: 30.11% | 22.7s
+Epoch 40/50 | Loss: 2.4691 | Acc: 30.10% | 22.6s
+Epoch 41/50 | Loss: 2.4697 | Acc: 30.08% | 22.7s
+Epoch 42/50 | Loss: 2.4699 | Acc: 30.08% | 22.7s
+Epoch 43/50 | Loss: 2.4707 | Acc: 30.06% | 22.7s
+Epoch 44/50 | Loss: 2.4708 | Acc: 30.05% | 22.7s
+Epoch 45/50 | Loss: 2.4712 | Acc: 30.03% | 22.7s
+Epoch 46/50 | Loss: 2.4723 | Acc: 30.01% | 22.7s
+Epoch 47/50 | Loss: 2.4722 | Acc: 30.02% | 22.7s
+Epoch 48/50 | Loss: 2.4736 | Acc: 29.97% | 22.6s
+Epoch 49/50 | Loss: 2.4740 | Acc: 29.97% | 22.6s
+Epoch 50/50 | Loss: 2.4741 | Acc: 29.96% | 22.8s
+--- Évaluation immédiate de GRU (sur 10k générés) ---
+   -> Hits : 0 | Unicité : 9913/10000
+
+--- Entraînement LSTM (Layers: 3, Hidden: 256) ---
+Epoch  1/50 | Loss: 2.8447 | Acc: 21.22% | 26.0s
+Epoch  2/50 | Loss: 2.6375 | Acc: 25.69% | 25.9s
+Epoch  3/50 | Loss: 2.5751 | Acc: 27.39% | 26.0s
+Epoch  4/50 | Loss: 2.5396 | Acc: 28.33% | 26.0s
+Epoch  5/50 | Loss: 2.5164 | Acc: 28.92% | 26.0s
+Epoch  6/50 | Loss: 2.4992 | Acc: 29.34% | 26.0s
+Epoch  7/50 | Loss: 2.4854 | Acc: 29.69% | 26.0s
+Epoch  8/50 | Loss: 2.4749 | Acc: 29.93% | 26.1s
+Epoch  9/50 | Loss: 2.4659 | Acc: 30.16% | 26.4s
+Epoch 10/50 | Loss: 2.4581 | Acc: 30.37% | 27.7s
+Epoch 11/50 | Loss: 2.4516 | Acc: 30.52% | 26.0s
+Epoch 12/50 | Loss: 2.4457 | Acc: 30.67% | 25.9s
+Epoch 13/50 | Loss: 2.4407 | Acc: 30.77% | 25.9s
+Epoch 14/50 | Loss: 2.4360 | Acc: 30.86% | 26.0s
+Epoch 15/50 | Loss: 2.4320 | Acc: 30.98% | 26.0s
+Epoch 16/50 | Loss: 2.4280 | Acc: 31.08% | 25.9s
+Epoch 17/50 | Loss: 2.4244 | Acc: 31.15% | 26.0s
+Epoch 18/50 | Loss: 2.4214 | Acc: 31.24% | 26.0s
+Epoch 19/50 | Loss: 2.4183 | Acc: 31.31% | 26.0s
+Epoch 20/50 | Loss: 2.4159 | Acc: 31.36% | 26.0s
+Epoch 21/50 | Loss: 2.4133 | Acc: 31.44% | 26.0s
+Epoch 22/50 | Loss: 2.4108 | Acc: 31.48% | 25.9s
+Epoch 23/50 | Loss: 2.4085 | Acc: 31.54% | 26.1s
+Epoch 24/50 | Loss: 2.4063 | Acc: 31.60% | 25.9s
+Epoch 25/50 | Loss: 2.4044 | Acc: 31.63% | 26.0s
+Epoch 26/50 | Loss: 2.4026 | Acc: 31.68% | 26.0s
+Epoch 27/50 | Loss: 2.4010 | Acc: 31.73% | 26.0s
+Epoch 28/50 | Loss: 2.3990 | Acc: 31.79% | 26.0s
+Epoch 29/50 | Loss: 2.3977 | Acc: 31.80% | 26.0s
+Epoch 30/50 | Loss: 2.3962 | Acc: 31.82% | 26.0s
+Epoch 31/50 | Loss: 2.3946 | Acc: 31.85% | 26.0s
+Epoch 32/50 | Loss: 2.3930 | Acc: 31.89% | 25.9s
+Epoch 33/50 | Loss: 2.3918 | Acc: 31.91% | 26.0s
+Epoch 34/50 | Loss: 2.3905 | Acc: 31.98% | 26.0s
+Epoch 35/50 | Loss: 2.3893 | Acc: 31.98% | 25.9s
+Epoch 36/50 | Loss: 2.3881 | Acc: 32.01% | 26.0s
+Epoch 37/50 | Loss: 2.3869 | Acc: 32.01% | 25.9s
+Epoch 38/50 | Loss: 2.3859 | Acc: 32.07% | 26.1s
+Epoch 39/50 | Loss: 2.3847 | Acc: 32.09% | 26.0s
+Epoch 40/50 | Loss: 2.3839 | Acc: 32.11% | 25.9s
+Epoch 41/50 | Loss: 2.3831 | Acc: 32.12% | 25.9s
+Epoch 42/50 | Loss: 2.3818 | Acc: 32.16% | 26.1s
+Epoch 43/50 | Loss: 2.3809 | Acc: 32.16% | 25.9s
+Epoch 44/50 | Loss: 2.3803 | Acc: 32.18% | 26.0s
+Epoch 45/50 | Loss: 2.3796 | Acc: 32.20% | 26.0s
+Epoch 46/50 | Loss: 2.3783 | Acc: 32.23% | 26.1s
+Epoch 47/50 | Loss: 2.3777 | Acc: 32.27% | 25.9s
+Epoch 48/50 | Loss: 2.3767 | Acc: 32.28% | 26.0s
+Epoch 49/50 | Loss: 2.3763 | Acc: 32.26% | 26.0s
+Epoch 50/50 | Loss: 2.3755 | Acc: 32.31% | 26.0s
+--- Évaluation immédiate de LSTM (sur 10k générés) ---
+   -> Hits : 0 | Unicité : 9923/10000
+
+🏆 Meilleur modèle : GRU. Lancement des grosses générations...
+Génération de 100k.txt...
+============================================
+  FIN : Mon Mar 30 01:48:06 CEST 2026
+============================================

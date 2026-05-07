@@ -1,0 +1,94 @@
+============================================
+  JOB ID     : 20725
+  NOEUD      : achille
+  GPU        : 0
+  DEBUT      : Sat Mar 28 23:08:08 CET 2026
+============================================
+Sat Mar 28 23:08:09 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:D8:00.0 Off |                    0 |
+| N/A   35C    P0               28W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+📊 375853 mots de passe chargés
+
+============================================================
+🔬 COMPARAISON DES MODÈLES RNN/LSTM/GRU
+============================================================
+
+🚀 Entraînement du modèle RNN...
+✓ Vocabulaire: 15 caractères uniques
+Epoch 1/10 - Loss: 2.0506
+Epoch 2/10 - Loss: 1.9560
+Epoch 3/10 - Loss: 1.9480
+Epoch 4/10 - Loss: 1.9454
+Epoch 5/10 - Loss: 1.9455
+Epoch 6/10 - Loss: 1.9407
+Epoch 7/10 - Loss: 1.9372
+Epoch 8/10 - Loss: 1.9346
+Epoch 9/10 - Loss: 1.9330
+Epoch 10/10 - Loss: 1.9303
+  Loss: 1.9303
+  Temps: 10.45s
+  Longueur moyenne: 4.58
+  Ratio unique: 100.00%
+
+🚀 Entraînement du modèle LSTM...
+✓ Vocabulaire: 15 caractères uniques
+Epoch 1/10 - Loss: 2.2334
+Epoch 2/10 - Loss: 1.9707
+Epoch 3/10 - Loss: 1.9485
+Epoch 4/10 - Loss: 1.9394
+Epoch 5/10 - Loss: 1.9381
+Epoch 6/10 - Loss: 1.9369
+Epoch 7/10 - Loss: 1.9337
+Epoch 8/10 - Loss: 1.9296
+Epoch 9/10 - Loss: 1.9309
+Epoch 10/10 - Loss: 1.9295
+  Loss: 1.9295
+  Temps: 6.50s
+  Longueur moyenne: 4.53
+  Ratio unique: 100.00%
+
+🚀 Entraînement du modèle GRU...
+✓ Vocabulaire: 15 caractères uniques
+Epoch 1/10 - Loss: 2.1287
+Epoch 2/10 - Loss: 1.9653
+Epoch 3/10 - Loss: 1.9523
+Epoch 4/10 - Loss: 1.9409
+Epoch 5/10 - Loss: 1.9409
+Epoch 6/10 - Loss: 1.9369
+Epoch 7/10 - Loss: 1.9349
+Epoch 8/10 - Loss: 1.9340
+Epoch 9/10 - Loss: 1.9326
+Epoch 10/10 - Loss: 1.9330
+  Loss: 1.9330
+  Temps: 5.66s
+  Longueur moyenne: 4.32
+  Ratio unique: 100.00%
+
+============================================================
+📊 TABLEAU COMPARATIF
+============================================================
+Modèle     Loss         Temps (s)    Longueur   Unique    
+------------------------------------------------------------
+RNN        1.9303       10.45        4.58       100.00%   
+LSTM       1.9295       6.50         4.53       100.00%   
+GRU        1.9330       5.66         4.32       100.00%   
+============================================
+  FIN : Sat Mar 28 23:08:40 CET 2026
+============================================

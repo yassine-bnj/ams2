@@ -1,0 +1,41 @@
+{
+  "model": "LSTM",
+  "file": "results_full_version1/generated_lstm_100k.txt",
+  "base": {
+    "total": 100000,
+    "unique": 99654,
+    "pct_unique": 99.65,
+    "avg_length": 7.9,
+    "pct_digits": 9.95,
+    "pct_letters": 29.51,
+    "pct_mixed": 60.08
+  },
+  "coverage": {
+    "eval_size": 1999,
+    "matches": 17,
+    "coverage_rate": 0.85
+  },
+  "trivial": {
+    "trivial_exact": 4,
+    "trivial_pattern": 77,
+    "total_trivial": 81,
+    "pct_trivial": 0.08
+  },
+  "patterns": {
+    "counts": {
+      "mot_annee": 1807,
+      "mot_chiffres": 33915,
+      "chiffres_mot": 4611,
+      "majuscule_init": 2020,
+      "mot_special": 277,
+      "double_mot": 44377,
+      "leetspeak": 48924
+    },
+    "total_realistic": 135931,
+    "pct_realistic": 135.93
+  },
+  "score": {
+    "total": 95.1,
+    "grade": "Excellent"
+  }
+}

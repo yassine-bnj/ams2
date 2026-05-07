@@ -1,0 +1,177 @@
+============================================
+  JOB ID     : 20730
+  NOEUD      : heracles
+  GPU        : 0
+  DEBUT      : Sun Mar 29 00:35:06 CET 2026
+============================================
+Sun Mar 29 00:35:07 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:AF:00.0 Off |                    0 |
+| N/A   37C    P0               27W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+📂 Chargement des données...
+📊 375853 mots de passe chargés
+
+======================================================================
+🔬 COMPARAISON LSTM vs GRU - VERSION OPTIMISÉE
+======================================================================
+
+🚀 Modèle LSTM...
+🚀 Device: cuda
+📊 GPU: Tesla P100-PCIE-16GB
+✓ 374865 mots de passe après filtrage
+🔍 Caractères uniques: 92
+📝 Top 10: [('a', 189038), ('e', 183121), ('1', 146925), ('o', 132656), ('r', 124064), ('s', 119559), ('n', 119547), ('i', 118027), ('2', 108473), ('l', 103493)]
+✓ Vocabulaire: 95 caractères
+  - Lettres: 52, Chiffres: 10, Spéciaux: 30
+Epoch 1/50 - Loss: 2.7527 - Accuracy: 22.90%
+Epoch 2/50 - Loss: 2.6452 - Accuracy: 25.52%
+Epoch 3/50 - Loss: 2.6147 - Accuracy: 26.41%
+Epoch 4/50 - Loss: 2.5955 - Accuracy: 26.93%
+Epoch 5/50 - Loss: 2.5814 - Accuracy: 27.31%
+Epoch 6/50 - Loss: 2.5724 - Accuracy: 27.59%
+Epoch 7/50 - Loss: 2.5636 - Accuracy: 27.80%
+Epoch 8/50 - Loss: 2.5575 - Accuracy: 27.98%
+Epoch 9/50 - Loss: 2.5518 - Accuracy: 28.12%
+Epoch 10/50 - Loss: 2.5476 - Accuracy: 28.26%
+Epoch 11/50 - Loss: 2.5430 - Accuracy: 28.37%
+Epoch 12/50 - Loss: 2.5392 - Accuracy: 28.45%
+Epoch 13/50 - Loss: 2.5357 - Accuracy: 28.56%
+Epoch 14/50 - Loss: 2.5332 - Accuracy: 28.65%
+Epoch 15/50 - Loss: 2.5297 - Accuracy: 28.74%
+Epoch 16/50 - Loss: 2.5081 - Accuracy: 29.24%
+Epoch 17/50 - Loss: 2.4994 - Accuracy: 29.44%
+Epoch 18/50 - Loss: 2.4944 - Accuracy: 29.56%
+Epoch 19/50 - Loss: 2.4903 - Accuracy: 29.65%
+Epoch 20/50 - Loss: 2.4870 - Accuracy: 29.74%
+Epoch 21/50 - Loss: 2.4842 - Accuracy: 29.80%
+Epoch 22/50 - Loss: 2.4813 - Accuracy: 29.91%
+Epoch 23/50 - Loss: 2.4781 - Accuracy: 29.93%
+Epoch 24/50 - Loss: 2.4753 - Accuracy: 30.03%
+Epoch 25/50 - Loss: 2.4727 - Accuracy: 30.10%
+Epoch 26/50 - Loss: 2.4705 - Accuracy: 30.17%
+Epoch 27/50 - Loss: 2.4677 - Accuracy: 30.22%
+Epoch 28/50 - Loss: 2.4661 - Accuracy: 30.26%
+Epoch 29/50 - Loss: 2.4634 - Accuracy: 30.34%
+Epoch 30/50 - Loss: 2.4613 - Accuracy: 30.38%
+Epoch 31/50 - Loss: 2.4501 - Accuracy: 30.64%
+Epoch 32/50 - Loss: 2.4451 - Accuracy: 30.75%
+Epoch 33/50 - Loss: 2.4423 - Accuracy: 30.83%
+Epoch 34/50 - Loss: 2.4396 - Accuracy: 30.89%
+Epoch 35/50 - Loss: 2.4379 - Accuracy: 30.93%
+Epoch 36/50 - Loss: 2.4359 - Accuracy: 30.98%
+Epoch 37/50 - Loss: 2.4339 - Accuracy: 31.04%
+Epoch 38/50 - Loss: 2.4322 - Accuracy: 31.07%
+Epoch 39/50 - Loss: 2.4301 - Accuracy: 31.11%
+Epoch 40/50 - Loss: 2.4285 - Accuracy: 31.12%
+Epoch 41/50 - Loss: 2.4269 - Accuracy: 31.19%
+Epoch 42/50 - Loss: 2.4252 - Accuracy: 31.19%
+Epoch 43/50 - Loss: 2.4237 - Accuracy: 31.26%
+Epoch 44/50 - Loss: 2.4215 - Accuracy: 31.32%
+Epoch 45/50 - Loss: 2.4201 - Accuracy: 31.37%
+Epoch 46/50 - Loss: 2.4137 - Accuracy: 31.50%
+Epoch 47/50 - Loss: 2.4113 - Accuracy: 31.54%
+Epoch 48/50 - Loss: 2.4099 - Accuracy: 31.59%
+Epoch 49/50 - Loss: 2.4080 - Accuracy: 31.63%
+Epoch 50/50 - Loss: 2.4071 - Accuracy: 31.65%
+
+  ✓ Loss: 2.4071
+  ✓ Accuracy: 31.65%
+  ✓ Temps: 4384.85s
+  ✓ % Mixte: 64.00%
+  ✓ Exemples: ['5t@2Ne22s43', 'tdv2cudowit3', 'ih2fl']
+
+🚀 Modèle GRU...
+🚀 Device: cuda
+📊 GPU: Tesla P100-PCIE-16GB
+✓ 374865 mots de passe après filtrage
+🔍 Caractères uniques: 92
+📝 Top 10: [('a', 189038), ('e', 183121), ('1', 146925), ('o', 132656), ('r', 124064), ('s', 119559), ('n', 119547), ('i', 118027), ('2', 108473), ('l', 103493)]
+✓ Vocabulaire: 95 caractères
+  - Lettres: 52, Chiffres: 10, Spéciaux: 30
+Epoch 1/50 - Loss: 2.8555 - Accuracy: 20.59%
+Epoch 2/50 - Loss: 2.8367 - Accuracy: 20.88%
+Epoch 3/50 - Loss: 2.8342 - Accuracy: 20.94%
+Epoch 4/50 - Loss: 2.8329 - Accuracy: 20.94%
+Epoch 5/50 - Loss: 2.8379 - Accuracy: 20.83%
+Epoch 6/50 - Loss: 2.8364 - Accuracy: 20.83%
+Epoch 7/50 - Loss: 2.8382 - Accuracy: 20.82%
+Epoch 8/50 - Loss: 2.8381 - Accuracy: 20.82%
+Epoch 9/50 - Loss: 2.8378 - Accuracy: 20.81%
+Epoch 10/50 - Loss: 2.8372 - Accuracy: 20.83%
+Epoch 11/50 - Loss: 2.8398 - Accuracy: 20.77%
+Epoch 12/50 - Loss: 2.8347 - Accuracy: 20.89%
+Epoch 13/50 - Loss: 2.8366 - Accuracy: 20.84%
+Epoch 14/50 - Loss: 2.8364 - Accuracy: 20.83%
+Epoch 15/50 - Loss: 2.8352 - Accuracy: 20.83%
+Epoch 16/50 - Loss: 2.8098 - Accuracy: 21.37%
+Epoch 17/50 - Loss: 2.8046 - Accuracy: 21.48%
+Epoch 18/50 - Loss: 2.8014 - Accuracy: 21.55%
+Epoch 19/50 - Loss: 2.7987 - Accuracy: 21.59%
+Epoch 20/50 - Loss: 2.7985 - Accuracy: 21.59%
+Epoch 21/50 - Loss: 2.7967 - Accuracy: 21.64%
+Epoch 22/50 - Loss: 2.7960 - Accuracy: 21.64%
+Epoch 23/50 - Loss: 2.7949 - Accuracy: 21.68%
+Epoch 24/50 - Loss: 2.7938 - Accuracy: 21.72%
+Epoch 25/50 - Loss: 2.7933 - Accuracy: 21.73%
+Epoch 26/50 - Loss: 2.7927 - Accuracy: 21.73%
+Epoch 27/50 - Loss: 2.7922 - Accuracy: 21.74%
+Epoch 28/50 - Loss: 2.7919 - Accuracy: 21.76%
+Epoch 29/50 - Loss: 2.7917 - Accuracy: 21.77%
+Epoch 30/50 - Loss: 2.7902 - Accuracy: 21.78%
+Epoch 31/50 - Loss: 2.7795 - Accuracy: 22.05%
+Epoch 32/50 - Loss: 2.7763 - Accuracy: 22.12%
+Epoch 33/50 - Loss: 2.7755 - Accuracy: 22.14%
+Epoch 34/50 - Loss: 2.7739 - Accuracy: 22.16%
+Epoch 35/50 - Loss: 2.7735 - Accuracy: 22.19%
+Epoch 36/50 - Loss: 2.7738 - Accuracy: 22.19%
+Epoch 37/50 - Loss: 2.7725 - Accuracy: 22.20%
+Epoch 38/50 - Loss: 2.7718 - Accuracy: 22.23%
+Epoch 39/50 - Loss: 2.7716 - Accuracy: 22.21%
+Epoch 40/50 - Loss: 2.7705 - Accuracy: 22.22%
+Epoch 41/50 - Loss: 2.7701 - Accuracy: 22.23%
+Epoch 42/50 - Loss: 2.7700 - Accuracy: 22.27%
+Epoch 43/50 - Loss: 2.7691 - Accuracy: 22.25%
+Epoch 44/50 - Loss: 2.7689 - Accuracy: 22.29%
+Epoch 45/50 - Loss: 2.7691 - Accuracy: 22.26%
+Epoch 46/50 - Loss: 2.7635 - Accuracy: 22.38%
+Epoch 47/50 - Loss: 2.7617 - Accuracy: 22.45%
+Epoch 48/50 - Loss: 2.7610 - Accuracy: 22.45%
+Epoch 49/50 - Loss: 2.7601 - Accuracy: 22.48%
+Epoch 50/50 - Loss: 2.7599 - Accuracy: 22.47%
+
+  ✓ Loss: 2.7599
+  ✓ Accuracy: 22.47%
+  ✓ Temps: 3467.11s
+  ✓ % Mixte: 79.00%
+  ✓ Exemples: ['oterebd4mr', '110nt8tqUc', 'nygvf9cs']
+
+======================================================================
+📊 TABLEAU FINAL
+======================================================================
+Modèle     Loss         Accuracy     Temps      Mixte     
+----------------------------------------------------------------------
+LSTM       2.4071       31.65      % 4384.85   s 64.00     %
+GRU        2.7599       22.47      % 3467.11   s 79.00     %
+
+🏆 MEILLEUR: LSTM - Accuracy: 31.65%
+
+✓ Résultats sauvegardés: generated_passwords/model_comparison.json
+============================================
+  FIN : Sun Mar 29 03:46:13 CEST 2026
+============================================

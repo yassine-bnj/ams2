@@ -1,0 +1,4 @@
+usage: train.py [-h] [--train_file TRAIN_FILE] [--output_dir OUTPUT_DIR]
+                [--epochs EPOCHS] [--patience PATIENCE]
+                [--hidden_dim HIDDEN_DIM] [--model {LSTM,GRU,both}]
+train.py: error: unrecognized arguments: --gen_size 10000

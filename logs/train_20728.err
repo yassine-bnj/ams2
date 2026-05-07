@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "train.py", line 765, in <module>
+    with open(TRAIN_FILE, 'r', encoding='utf-8', errors='ignore') as f:
+NameError: name 'TRAIN_FILE' is not defined

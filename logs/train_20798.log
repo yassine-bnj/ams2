@@ -1,0 +1,58 @@
+============================================
+  JOB ID     : 20798
+  NOEUD      : achille
+  GPU        : 0
+  DEBUT      : Sat Apr  4 07:04:39 CEST 2026
+============================================
+Sat Apr  4 07:04:41 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:3B:00.0 Off |                    0 |
+| N/A   31C    P0               28W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+📥 Reconstruction du vocabulaire (depuis train.txt)...
+✅ Vocabulaire: 92 caractères
+📥 Chargement des données d'évaluation (eval.txt)...
+✅ 1982 mots de passe nettoyés pour l'évaluation.
+
+🔍 Calcul des métriques...
+📦 Poids chargés: gru_best.pth
+✅ GRU: Loss=3.4645 | Top-1=17.19% | Top-3=33.32% | Top-5=44.03%
+📦 Poids chargés: lstm_best.pth
+✅ LSTM: Loss=3.4691 | Top-1=16.67% | Top-3=33.30% | Top-5=43.81%
+📦 Poids chargés: transformer_best.pth
+✅ Transformer: Loss=3.6603 | Top-1=14.79% | Top-3=30.99% | Top-5=41.60%
+
+📄 Métriques exportées: `final_metrics.csv`
+
+📋 Tableau LaTeX pour ta soutenance/mémoire :
+\begin{table}[h]
+\centering
+\caption{Comparaison des métriques d'évaluation sur l'ensemble de test}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Modèle} & \textbf{Loss} & \textbf{Top-1 (\%)} & \textbf{Top-3 (\%)} & \textbf{Top-5 (\%)} \\
+\midrule
+GRU & 3.4645 & 17.19 & 33.32 & 44.03 \\
+LSTM & 3.4691 & 16.67 & 33.30 & 43.81 \\
+Transformer & 3.6603 & 14.79 & 30.99 & 41.60 \\
+\bottomrule
+\end{tabular}
+\end{table}
+============================================
+  FIN : Sat Apr  4 07:04:59 CEST 2026
+============================================

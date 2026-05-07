@@ -1,0 +1,234 @@
+============================================
+  JOB ID     : 20791
+  NOEUD      : achille
+  GPU        : 0
+  DEBUT      : Fri Apr  3 23:21:36 CEST 2026
+============================================
+Fri Apr  3 23:21:38 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:AF:00.0 Off |                    0 |
+| N/A   36C    P0               27W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+--- MODE MONO-COUCHE (NUM_LAYERS=1) ---
+
+🚀 Entraînement LSTM (1 Layer)...
+[LSTM] Ep  1 | Loss: 2.6791 | Acc_Réelle: 24.69% | Acc_Pad: 20.68%
+[LSTM] Ep  2 | Loss: 2.5694 | Acc_Réelle: 27.54% | Acc_Pad: 23.06%
+[LSTM] Ep  3 | Loss: 2.5348 | Acc_Réelle: 28.46% | Acc_Pad: 23.83%
+[LSTM] Ep  4 | Loss: 2.5147 | Acc_Réelle: 28.96% | Acc_Pad: 24.24%
+[LSTM] Ep  5 | Loss: 2.5008 | Acc_Réelle: 29.27% | Acc_Pad: 24.50%
+[LSTM] Ep  6 | Loss: 2.4905 | Acc_Réelle: 29.52% | Acc_Pad: 24.71%
+[LSTM] Ep  7 | Loss: 2.4821 | Acc_Réelle: 29.70% | Acc_Pad: 24.87%
+[LSTM] Ep  8 | Loss: 2.4754 | Acc_Réelle: 29.89% | Acc_Pad: 25.02%
+[LSTM] Ep  9 | Loss: 2.4695 | Acc_Réelle: 30.01% | Acc_Pad: 25.12%
+[LSTM] Ep 10 | Loss: 2.4647 | Acc_Réelle: 30.13% | Acc_Pad: 25.23%
+[LSTM] Ep 11 | Loss: 2.4604 | Acc_Réelle: 30.26% | Acc_Pad: 25.34%
+[LSTM] Ep 12 | Loss: 2.4571 | Acc_Réelle: 30.32% | Acc_Pad: 25.39%
+[LSTM] Ep 13 | Loss: 2.4537 | Acc_Réelle: 30.40% | Acc_Pad: 25.46%
+[LSTM] Ep 14 | Loss: 2.4509 | Acc_Réelle: 30.46% | Acc_Pad: 25.50%
+[LSTM] Ep 15 | Loss: 2.4485 | Acc_Réelle: 30.52% | Acc_Pad: 25.55%
+[LSTM] Ep 16 | Loss: 2.4462 | Acc_Réelle: 30.58% | Acc_Pad: 25.60%
+[LSTM] Ep 17 | Loss: 2.4442 | Acc_Réelle: 30.62% | Acc_Pad: 25.64%
+[LSTM] Ep 18 | Loss: 2.4422 | Acc_Réelle: 30.67% | Acc_Pad: 25.68%
+[LSTM] Ep 19 | Loss: 2.4404 | Acc_Réelle: 30.71% | Acc_Pad: 25.71%
+[LSTM] Ep 20 | Loss: 2.4389 | Acc_Réelle: 30.75% | Acc_Pad: 25.75%
+[LSTM] Ep 21 | Loss: 2.4373 | Acc_Réelle: 30.77% | Acc_Pad: 25.76%
+[LSTM] Ep 22 | Loss: 2.4359 | Acc_Réelle: 30.82% | Acc_Pad: 25.80%
+[LSTM] Ep 23 | Loss: 2.4346 | Acc_Réelle: 30.82% | Acc_Pad: 25.80%
+[LSTM] Ep 24 | Loss: 2.4336 | Acc_Réelle: 30.87% | Acc_Pad: 25.85%
+[LSTM] Ep 25 | Loss: 2.4325 | Acc_Réelle: 30.88% | Acc_Pad: 25.85%
+[LSTM] Ep 26 | Loss: 2.4315 | Acc_Réelle: 30.91% | Acc_Pad: 25.88%
+[LSTM] Ep 27 | Loss: 2.4307 | Acc_Réelle: 30.94% | Acc_Pad: 25.90%
+[LSTM] Ep 28 | Loss: 2.4297 | Acc_Réelle: 30.98% | Acc_Pad: 25.94%
+[LSTM] Ep 29 | Loss: 2.4288 | Acc_Réelle: 30.98% | Acc_Pad: 25.94%
+[LSTM] Ep 30 | Loss: 2.4283 | Acc_Réelle: 31.01% | Acc_Pad: 25.96%
+[LSTM] Ep 31 | Loss: 2.4274 | Acc_Réelle: 31.02% | Acc_Pad: 25.98%
+[LSTM] Ep 32 | Loss: 2.4266 | Acc_Réelle: 31.03% | Acc_Pad: 25.98%
+[LSTM] Ep 33 | Loss: 2.4260 | Acc_Réelle: 31.02% | Acc_Pad: 25.97%
+[LSTM] Ep 34 | Loss: 2.4255 | Acc_Réelle: 31.04% | Acc_Pad: 25.99%
+[LSTM] Ep 35 | Loss: 2.4248 | Acc_Réelle: 31.06% | Acc_Pad: 26.00%
+[LSTM] Ep 36 | Loss: 2.4242 | Acc_Réelle: 31.06% | Acc_Pad: 26.00%
+[LSTM] Ep 37 | Loss: 2.4238 | Acc_Réelle: 31.07% | Acc_Pad: 26.02%
+[LSTM] Ep 38 | Loss: 2.4233 | Acc_Réelle: 31.09% | Acc_Pad: 26.03%
+[LSTM] Ep 39 | Loss: 2.4228 | Acc_Réelle: 31.09% | Acc_Pad: 26.03%
+[LSTM] Ep 40 | Loss: 2.4223 | Acc_Réelle: 31.12% | Acc_Pad: 26.06%
+[LSTM] Ep 41 | Loss: 2.4218 | Acc_Réelle: 31.11% | Acc_Pad: 26.05%
+[LSTM] Ep 42 | Loss: 2.4215 | Acc_Réelle: 31.12% | Acc_Pad: 26.06%
+[LSTM] Ep 43 | Loss: 2.4210 | Acc_Réelle: 31.13% | Acc_Pad: 26.06%
+[LSTM] Ep 44 | Loss: 2.4207 | Acc_Réelle: 31.16% | Acc_Pad: 26.09%
+[LSTM] Ep 45 | Loss: 2.4201 | Acc_Réelle: 31.15% | Acc_Pad: 26.08%
+[LSTM] Ep 46 | Loss: 2.4198 | Acc_Réelle: 31.16% | Acc_Pad: 26.09%
+[LSTM] Ep 47 | Loss: 2.4197 | Acc_Réelle: 31.15% | Acc_Pad: 26.08%
+[LSTM] Ep 48 | Loss: 2.4192 | Acc_Réelle: 31.16% | Acc_Pad: 26.09%
+[LSTM] Ep 49 | Loss: 2.4189 | Acc_Réelle: 31.17% | Acc_Pad: 26.10%
+[LSTM] Ep 50 | Loss: 2.4187 | Acc_Réelle: 31.19% | Acc_Pad: 26.11%
+[LSTM] Ep 51 | Loss: 2.4183 | Acc_Réelle: 31.20% | Acc_Pad: 26.12%
+[LSTM] Ep 52 | Loss: 2.4179 | Acc_Réelle: 31.20% | Acc_Pad: 26.12%
+[LSTM] Ep 53 | Loss: 2.4174 | Acc_Réelle: 31.20% | Acc_Pad: 26.12%
+[LSTM] Ep 54 | Loss: 2.4171 | Acc_Réelle: 31.22% | Acc_Pad: 26.14%
+[LSTM] Ep 55 | Loss: 2.4172 | Acc_Réelle: 31.22% | Acc_Pad: 26.14%
+[LSTM] Ep 56 | Loss: 2.4168 | Acc_Réelle: 31.22% | Acc_Pad: 26.14%
+[LSTM] Ep 57 | Loss: 2.4167 | Acc_Réelle: 31.22% | Acc_Pad: 26.14%
+[LSTM] Ep 58 | Loss: 2.4165 | Acc_Réelle: 31.24% | Acc_Pad: 26.16%
+[LSTM] Ep 59 | Loss: 2.4159 | Acc_Réelle: 31.26% | Acc_Pad: 26.17%
+[LSTM] Ep 60 | Loss: 2.4158 | Acc_Réelle: 31.26% | Acc_Pad: 26.18%
+[LSTM] Ep 61 | Loss: 2.4155 | Acc_Réelle: 31.25% | Acc_Pad: 26.16%
+[LSTM] Ep 62 | Loss: 2.4153 | Acc_Réelle: 31.28% | Acc_Pad: 26.19%
+[LSTM] Ep 63 | Loss: 2.4150 | Acc_Réelle: 31.27% | Acc_Pad: 26.18%
+[LSTM] Ep 64 | Loss: 2.4148 | Acc_Réelle: 31.28% | Acc_Pad: 26.19%
+[LSTM] Ep 65 | Loss: 2.4147 | Acc_Réelle: 31.30% | Acc_Pad: 26.21%
+[LSTM] Ep 66 | Loss: 2.4147 | Acc_Réelle: 31.27% | Acc_Pad: 26.18%
+[LSTM] Ep 67 | Loss: 2.4142 | Acc_Réelle: 31.29% | Acc_Pad: 26.19%
+[LSTM] Ep 68 | Loss: 2.4142 | Acc_Réelle: 31.28% | Acc_Pad: 26.19%
+[LSTM] Ep 69 | Loss: 2.4139 | Acc_Réelle: 31.29% | Acc_Pad: 26.20%
+[LSTM] Ep 70 | Loss: 2.4139 | Acc_Réelle: 31.30% | Acc_Pad: 26.20%
+[LSTM] Ep 71 | Loss: 2.4134 | Acc_Réelle: 31.31% | Acc_Pad: 26.21%
+[LSTM] Ep 72 | Loss: 2.4132 | Acc_Réelle: 31.31% | Acc_Pad: 26.21%
+[LSTM] Ep 73 | Loss: 2.4130 | Acc_Réelle: 31.30% | Acc_Pad: 26.20%
+[LSTM] Ep 74 | Loss: 2.4130 | Acc_Réelle: 31.31% | Acc_Pad: 26.21%
+[LSTM] Ep 75 | Loss: 2.4128 | Acc_Réelle: 31.30% | Acc_Pad: 26.21%
+[LSTM] Ep 76 | Loss: 2.4126 | Acc_Réelle: 31.33% | Acc_Pad: 26.23%
+[LSTM] Ep 77 | Loss: 2.4124 | Acc_Réelle: 31.32% | Acc_Pad: 26.22%
+[LSTM] Ep 78 | Loss: 2.4124 | Acc_Réelle: 31.35% | Acc_Pad: 26.25%
+[LSTM] Ep 79 | Loss: 2.4121 | Acc_Réelle: 31.34% | Acc_Pad: 26.24%
+[LSTM] Ep 80 | Loss: 2.4120 | Acc_Réelle: 31.32% | Acc_Pad: 26.22%
+[LSTM] Ep 81 | Loss: 2.4119 | Acc_Réelle: 31.33% | Acc_Pad: 26.23%
+[LSTM] Ep 82 | Loss: 2.4118 | Acc_Réelle: 31.34% | Acc_Pad: 26.24%
+[LSTM] Ep 83 | Loss: 2.4115 | Acc_Réelle: 31.33% | Acc_Pad: 26.23%
+[LSTM] Ep 84 | Loss: 2.4112 | Acc_Réelle: 31.37% | Acc_Pad: 26.27%
+[LSTM] Ep 85 | Loss: 2.4110 | Acc_Réelle: 31.34% | Acc_Pad: 26.24%
+[LSTM] Ep 86 | Loss: 2.4109 | Acc_Réelle: 31.35% | Acc_Pad: 26.25%
+[LSTM] Ep 87 | Loss: 2.4109 | Acc_Réelle: 31.35% | Acc_Pad: 26.25%
+[LSTM] Ep 88 | Loss: 2.4106 | Acc_Réelle: 31.36% | Acc_Pad: 26.26%
+[LSTM] Ep 89 | Loss: 2.4106 | Acc_Réelle: 31.35% | Acc_Pad: 26.25%
+[LSTM] Ep 90 | Loss: 2.4104 | Acc_Réelle: 31.39% | Acc_Pad: 26.29%
+[LSTM] Ep 91 | Loss: 2.4102 | Acc_Réelle: 31.38% | Acc_Pad: 26.27%
+[LSTM] Ep 92 | Loss: 2.4102 | Acc_Réelle: 31.37% | Acc_Pad: 26.26%
+[LSTM] Ep 93 | Loss: 2.4101 | Acc_Réelle: 31.36% | Acc_Pad: 26.26%
+[LSTM] Ep 94 | Loss: 2.4097 | Acc_Réelle: 31.39% | Acc_Pad: 26.28%
+[LSTM] Ep 95 | Loss: 2.4097 | Acc_Réelle: 31.37% | Acc_Pad: 26.27%
+[LSTM] Ep 96 | Loss: 2.4095 | Acc_Réelle: 31.39% | Acc_Pad: 26.28%
+[LSTM] Ep 97 | Loss: 2.4096 | Acc_Réelle: 31.40% | Acc_Pad: 26.29%
+[LSTM] Ep 98 | Loss: 2.3800 | Acc_Réelle: 32.11% | Acc_Pad: 26.89%
+[LSTM] Ep 99 | Loss: 2.3741 | Acc_Réelle: 32.27% | Acc_Pad: 27.02%
+[LSTM] Ep 100 | Loss: 2.3724 | Acc_Réelle: 32.31% | Acc_Pad: 27.05%
+
+🚀 Entraînement GRU (1 Layer)...
+[GRU] Ep  1 | Loss: 2.6730 | Acc_Réelle: 24.92% | Acc_Pad: 20.86%
+[GRU] Ep  2 | Loss: 2.5837 | Acc_Réelle: 27.29% | Acc_Pad: 22.85%
+[GRU] Ep  3 | Loss: 2.5584 | Acc_Réelle: 27.93% | Acc_Pad: 23.39%
+[GRU] Ep  4 | Loss: 2.5440 | Acc_Réelle: 28.31% | Acc_Pad: 23.70%
+[GRU] Ep  5 | Loss: 2.5336 | Acc_Réelle: 28.57% | Acc_Pad: 23.92%
+[GRU] Ep  6 | Loss: 2.5260 | Acc_Réelle: 28.74% | Acc_Pad: 24.07%
+[GRU] Ep  7 | Loss: 2.5196 | Acc_Réelle: 28.92% | Acc_Pad: 24.21%
+[GRU] Ep  8 | Loss: 2.5148 | Acc_Réelle: 29.03% | Acc_Pad: 24.31%
+[GRU] Ep  9 | Loss: 2.5104 | Acc_Réelle: 29.17% | Acc_Pad: 24.42%
+[GRU] Ep 10 | Loss: 2.5069 | Acc_Réelle: 29.20% | Acc_Pad: 24.45%
+[GRU] Ep 11 | Loss: 2.5036 | Acc_Réelle: 29.30% | Acc_Pad: 24.53%
+[GRU] Ep 12 | Loss: 2.5010 | Acc_Réelle: 29.36% | Acc_Pad: 24.59%
+[GRU] Ep 13 | Loss: 2.4983 | Acc_Réelle: 29.42% | Acc_Pad: 24.63%
+[GRU] Ep 14 | Loss: 2.4963 | Acc_Réelle: 29.47% | Acc_Pad: 24.67%
+[GRU] Ep 15 | Loss: 2.4941 | Acc_Réelle: 29.52% | Acc_Pad: 24.71%
+[GRU] Ep 16 | Loss: 2.4925 | Acc_Réelle: 29.58% | Acc_Pad: 24.76%
+[GRU] Ep 17 | Loss: 2.4909 | Acc_Réelle: 29.58% | Acc_Pad: 24.76%
+[GRU] Ep 18 | Loss: 2.4895 | Acc_Réelle: 29.63% | Acc_Pad: 24.81%
+[GRU] Ep 19 | Loss: 2.4882 | Acc_Réelle: 29.66% | Acc_Pad: 24.83%
+[GRU] Ep 20 | Loss: 2.4870 | Acc_Réelle: 29.69% | Acc_Pad: 24.86%
+[GRU] Ep 21 | Loss: 2.4860 | Acc_Réelle: 29.70% | Acc_Pad: 24.87%
+[GRU] Ep 22 | Loss: 2.4850 | Acc_Réelle: 29.73% | Acc_Pad: 24.89%
+[GRU] Ep 23 | Loss: 2.4840 | Acc_Réelle: 29.78% | Acc_Pad: 24.93%
+[GRU] Ep 24 | Loss: 2.4829 | Acc_Réelle: 29.80% | Acc_Pad: 24.95%
+[GRU] Ep 25 | Loss: 2.4822 | Acc_Réelle: 29.81% | Acc_Pad: 24.96%
+[GRU] Ep 26 | Loss: 2.4815 | Acc_Réelle: 29.82% | Acc_Pad: 24.97%
+[GRU] Ep 27 | Loss: 2.4805 | Acc_Réelle: 29.83% | Acc_Pad: 24.97%
+[GRU] Ep 28 | Loss: 2.4799 | Acc_Réelle: 29.85% | Acc_Pad: 24.99%
+[GRU] Ep 29 | Loss: 2.4792 | Acc_Réelle: 29.86% | Acc_Pad: 25.00%
+[GRU] Ep 30 | Loss: 2.4784 | Acc_Réelle: 29.87% | Acc_Pad: 25.01%
+[GRU] Ep 31 | Loss: 2.4780 | Acc_Réelle: 29.90% | Acc_Pad: 25.04%
+[GRU] Ep 32 | Loss: 2.4773 | Acc_Réelle: 29.91% | Acc_Pad: 25.04%
+[GRU] Ep 33 | Loss: 2.4769 | Acc_Réelle: 29.94% | Acc_Pad: 25.07%
+[GRU] Ep 34 | Loss: 2.4761 | Acc_Réelle: 29.95% | Acc_Pad: 25.07%
+[GRU] Ep 35 | Loss: 2.4760 | Acc_Réelle: 29.96% | Acc_Pad: 25.08%
+[GRU] Ep 36 | Loss: 2.4752 | Acc_Réelle: 29.97% | Acc_Pad: 25.09%
+[GRU] Ep 37 | Loss: 2.4749 | Acc_Réelle: 29.97% | Acc_Pad: 25.09%
+[GRU] Ep 38 | Loss: 2.4743 | Acc_Réelle: 29.98% | Acc_Pad: 25.10%
+[GRU] Ep 39 | Loss: 2.4739 | Acc_Réelle: 30.00% | Acc_Pad: 25.12%
+[GRU] Ep 40 | Loss: 2.4735 | Acc_Réelle: 30.01% | Acc_Pad: 25.13%
+[GRU] Ep 41 | Loss: 2.4730 | Acc_Réelle: 30.01% | Acc_Pad: 25.12%
+[GRU] Ep 42 | Loss: 2.4726 | Acc_Réelle: 30.01% | Acc_Pad: 25.13%
+[GRU] Ep 43 | Loss: 2.4723 | Acc_Réelle: 30.03% | Acc_Pad: 25.14%
+[GRU] Ep 44 | Loss: 2.4720 | Acc_Réelle: 30.03% | Acc_Pad: 25.14%
+[GRU] Ep 45 | Loss: 2.4717 | Acc_Réelle: 30.04% | Acc_Pad: 25.15%
+[GRU] Ep 46 | Loss: 2.4714 | Acc_Réelle: 30.02% | Acc_Pad: 25.14%
+[GRU] Ep 47 | Loss: 2.4711 | Acc_Réelle: 30.04% | Acc_Pad: 25.15%
+[GRU] Ep 48 | Loss: 2.4708 | Acc_Réelle: 30.08% | Acc_Pad: 25.18%
+[GRU] Ep 49 | Loss: 2.4705 | Acc_Réelle: 30.07% | Acc_Pad: 25.18%
+[GRU] Ep 50 | Loss: 2.4704 | Acc_Réelle: 30.06% | Acc_Pad: 25.16%
+[GRU] Ep 51 | Loss: 2.4699 | Acc_Réelle: 30.06% | Acc_Pad: 25.17%
+[GRU] Ep 52 | Loss: 2.4698 | Acc_Réelle: 30.06% | Acc_Pad: 25.17%
+[GRU] Ep 53 | Loss: 2.4695 | Acc_Réelle: 30.08% | Acc_Pad: 25.18%
+[GRU] Ep 54 | Loss: 2.4693 | Acc_Réelle: 30.09% | Acc_Pad: 25.19%
+[GRU] Ep 55 | Loss: 2.4689 | Acc_Réelle: 30.11% | Acc_Pad: 25.21%
+[GRU] Ep 56 | Loss: 2.4687 | Acc_Réelle: 30.10% | Acc_Pad: 25.20%
+[GRU] Ep 57 | Loss: 2.4685 | Acc_Réelle: 30.12% | Acc_Pad: 25.22%
+[GRU] Ep 58 | Loss: 2.4683 | Acc_Réelle: 30.11% | Acc_Pad: 25.21%
+[GRU] Ep 59 | Loss: 2.4680 | Acc_Réelle: 30.14% | Acc_Pad: 25.24%
+[GRU] Ep 60 | Loss: 2.4678 | Acc_Réelle: 30.10% | Acc_Pad: 25.20%
+[GRU] Ep 61 | Loss: 2.4676 | Acc_Réelle: 30.13% | Acc_Pad: 25.23%
+[GRU] Ep 62 | Loss: 2.4673 | Acc_Réelle: 30.14% | Acc_Pad: 25.24%
+[GRU] Ep 63 | Loss: 2.4672 | Acc_Réelle: 30.15% | Acc_Pad: 25.25%
+[GRU] Ep 64 | Loss: 2.4668 | Acc_Réelle: 30.15% | Acc_Pad: 25.25%
+[GRU] Ep 65 | Loss: 2.4668 | Acc_Réelle: 30.16% | Acc_Pad: 25.25%
+[GRU] Ep 66 | Loss: 2.4666 | Acc_Réelle: 30.14% | Acc_Pad: 25.23%
+[GRU] Ep 67 | Loss: 2.4663 | Acc_Réelle: 30.16% | Acc_Pad: 25.25%
+[GRU] Ep 68 | Loss: 2.4662 | Acc_Réelle: 30.16% | Acc_Pad: 25.25%
+[GRU] Ep 69 | Loss: 2.4662 | Acc_Réelle: 30.16% | Acc_Pad: 25.25%
+[GRU] Ep 70 | Loss: 2.4660 | Acc_Réelle: 30.18% | Acc_Pad: 25.27%
+[GRU] Ep 71 | Loss: 2.4341 | Acc_Réelle: 30.96% | Acc_Pad: 25.92%
+[GRU] Ep 72 | Loss: 2.4274 | Acc_Réelle: 31.10% | Acc_Pad: 26.04%
+[GRU] Ep 73 | Loss: 2.4247 | Acc_Réelle: 31.17% | Acc_Pad: 26.10%
+[GRU] Ep 74 | Loss: 2.4232 | Acc_Réelle: 31.20% | Acc_Pad: 26.12%
+[GRU] Ep 75 | Loss: 2.4220 | Acc_Réelle: 31.24% | Acc_Pad: 26.16%
+[GRU] Ep 76 | Loss: 2.4214 | Acc_Réelle: 31.24% | Acc_Pad: 26.16%
+[GRU] Ep 77 | Loss: 2.4206 | Acc_Réelle: 31.29% | Acc_Pad: 26.20%
+[GRU] Ep 78 | Loss: 2.4199 | Acc_Réelle: 31.27% | Acc_Pad: 26.18%
+[GRU] Ep 79 | Loss: 2.4195 | Acc_Réelle: 31.31% | Acc_Pad: 26.22%
+[GRU] Ep 80 | Loss: 2.4191 | Acc_Réelle: 31.30% | Acc_Pad: 26.20%
+[GRU] Ep 81 | Loss: 2.4187 | Acc_Réelle: 31.31% | Acc_Pad: 26.21%
+[GRU] Ep 82 | Loss: 2.4182 | Acc_Réelle: 31.32% | Acc_Pad: 26.22%
+[GRU] Ep 83 | Loss: 2.4178 | Acc_Réelle: 31.33% | Acc_Pad: 26.23%
+[GRU] Ep 84 | Loss: 2.4176 | Acc_Réelle: 31.34% | Acc_Pad: 26.24%
+[GRU] Ep 85 | Loss: 2.4173 | Acc_Réelle: 31.32% | Acc_Pad: 26.22%
+[GRU] Ep 86 | Loss: 2.4172 | Acc_Réelle: 31.34% | Acc_Pad: 26.24%
+[GRU] Ep 87 | Loss: 2.4170 | Acc_Réelle: 31.34% | Acc_Pad: 26.24%
+[GRU] Ep 88 | Loss: 2.4168 | Acc_Réelle: 31.35% | Acc_Pad: 26.24%
+[GRU] Ep 89 | Loss: 2.4164 | Acc_Réelle: 31.36% | Acc_Pad: 26.25%
+[GRU] Ep 90 | Loss: 2.4162 | Acc_Réelle: 31.34% | Acc_Pad: 26.24%
+[GRU] Ep 91 | Loss: 2.4162 | Acc_Réelle: 31.36% | Acc_Pad: 26.26%
+[GRU] Ep 92 | Loss: 2.4160 | Acc_Réelle: 31.37% | Acc_Pad: 26.26%
+[GRU] Ep 93 | Loss: 2.4157 | Acc_Réelle: 31.38% | Acc_Pad: 26.28%
+[GRU] Ep 94 | Loss: 2.4155 | Acc_Réelle: 31.35% | Acc_Pad: 26.25%
+[GRU] Ep 95 | Loss: 2.4154 | Acc_Réelle: 31.36% | Acc_Pad: 26.25%
+[GRU] Ep 96 | Loss: 2.4152 | Acc_Réelle: 31.36% | Acc_Pad: 26.26%
+[GRU] Ep 97 | Loss: 2.4151 | Acc_Réelle: 31.38% | Acc_Pad: 26.27%
+[GRU] Ep 98 | Loss: 2.4149 | Acc_Réelle: 31.37% | Acc_Pad: 26.27%
+[GRU] Ep 99 | Loss: 2.4147 | Acc_Réelle: 31.39% | Acc_Pad: 26.28%
+[GRU] Ep 100 | Loss: 2.4145 | Acc_Réelle: 31.39% | Acc_Pad: 26.28%
+============================================
+  FIN : Sat Apr  4 00:16:51 CEST 2026
+============================================
