@@ -1,0 +1,90 @@
+============================================
+  JOB ID     : 20738
+  NOEUD      : heracles
+  GPU        : 0
+  DEBUT      : mon apr 6 06:36:35 CEST 2026
+============================================
+mon apr 6 06:36:37 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 530.30.02    CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Tesla P100-PCIE-16GB            Off| 00000000:AF:00.0 Off |                    0 |
+| N/A   37C    P0               27W / 250W|      0MiB / 16384MiB |      1%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+🔬 Transformer pour Génération de Mots de Passe
+============================================================
+📊 375853 mots de passe chargés
+🚀 Device: cuda
+✓ Vocabulaire: 95 caractères
+
+🎓 Entraînement...
+Epoch 1/50 - Loss: 3.0000 - Accuracy: 23.00%
+Epoch 2/50 - Loss: 2.8914 - Accuracy: 24.21%
+Epoch 3/50 - Loss: 2.7938 - Accuracy: 25.47%
+Epoch 4/50 - Loss: 2.7052 - Accuracy: 26.63%
+Epoch 5/50 - Loss: 2.6247 - Accuracy: 27.68%
+Epoch 6/50 - Loss: 2.5514 - Accuracy: 28.61%
+Epoch 7/50 - Loss: 2.4846 - Accuracy: 29.43%
+Epoch 8/50 - Loss: 2.4235 - Accuracy: 30.15%
+Epoch 9/50 - Loss: 2.3674 - Accuracy: 30.78%
+Epoch 10/50 - Loss: 2.3158 - Accuracy: 31.32%
+Epoch 11/50 - Loss: 2.2683 - Accuracy: 31.79%
+Epoch 12/50 - Loss: 2.2245 - Accuracy: 32.21%
+Epoch 13/50 - Loss: 2.1841 - Accuracy: 32.58%
+Epoch 14/50 - Loss: 2.1468 - Accuracy: 32.91%
+Epoch 15/50 - Loss: 2.1124 - Accuracy: 33.20%
+Epoch 16/50 - Loss: 2.0806 - Accuracy: 33.46%
+Epoch 17/50 - Loss: 2.0512 - Accuracy: 33.69%
+Epoch 18/50 - Loss: 2.0241 - Accuracy: 33.90%
+Epoch 19/50 - Loss: 1.9991 - Accuracy: 34.09%
+Epoch 20/50 - Loss: 1.9761 - Accuracy: 34.26%
+Epoch 21/50 - Loss: 1.9549 - Accuracy: 34.42%
+Epoch 22/50 - Loss: 1.9354 - Accuracy: 34.57%
+Epoch 23/50 - Loss: 1.9175 - Accuracy: 34.70%
+Epoch 24/50 - Loss: 1.9011 - Accuracy: 34.83%
+Epoch 25/50 - Loss: 1.8861 - Accuracy: 34.94%
+Epoch 26/50 - Loss: 1.8724 - Accuracy: 35.05%
+Epoch 27/50 - Loss: 1.8599 - Accuracy: 35.15%
+Epoch 28/50 - Loss: 1.8486 - Accuracy: 35.24%
+Epoch 29/50 - Loss: 1.8383 - Accuracy: 35.32%
+Epoch 30/50 - Loss: 1.8290 - Accuracy: 35.40%
+Epoch 31/50 - Loss: 1.8206 - Accuracy: 35.48%
+Epoch 32/50 - Loss: 1.8130 - Accuracy: 35.55%
+Epoch 33/50 - Loss: 1.8062 - Accuracy: 35.61%
+Epoch 34/50 - Loss: 1.8001 - Accuracy: 35.68%
+Epoch 35/50 - Loss: 1.7947 - Accuracy: 35.74%
+Epoch 36/50 - Loss: 1.7899 - Accuracy: 35.79%
+Epoch 37/50 - Loss: 1.7857 - Accuracy: 35.85%
+Epoch 38/50 - Loss: 1.7820 - Accuracy: 35.90%
+Epoch 39/50 - Loss: 1.7788 - Accuracy: 35.95%
+Epoch 40/50 - Loss: 1.7761 - Accuracy: 36.00%
+Epoch 41/50 - Loss: 1.7738 - Accuracy: 36.05%
+Epoch 42/50 - Loss: 1.7719 - Accuracy: 36.09%
+Epoch 43/50 - Loss: 1.7704 - Accuracy: 36.14%
+Epoch 44/50 - Loss: 1.7692 - Accuracy: 36.18%
+Epoch 45/50 - Loss: 1.7684 - Accuracy: 36.23%
+Epoch 46/50 - Loss: 1.7679 - Accuracy: 36.27%
+Epoch 47/50 - Loss: 1.7677 - Accuracy: 36.32%
+Epoch 48/50 - Loss: 1.7678 - Accuracy: 36.36%
+Epoch 49/50 - Loss: 1.7682 - Accuracy: 36.41%
+Epoch 50/50 - Loss: 1.9400 - Accuracy: 41.60%
+
+✓ Accuracy Finale: 41.60%
+
+📝 Exemples: ['P@ssw0rd!26', 'kL9#mQzX', 'th0m@s_95', 'rT5$wN2', 'Azerty_01!']
+============================================
+  FIN : mon apr 6 07:42:18 CEST 2026
+============================================
